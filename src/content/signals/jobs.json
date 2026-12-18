@@ -5,8 +5,8 @@
 	"metric": "US software postings on Indeed (Feb 2020 = 100)",
 	"solvedIf": "Demand for engineers keeps falling",
 	"trendLabel": "Indeed index for US software postings, February 1, 2020 = 100, against the federal funds rate. Both are monthly.",
-	"value": "80.8",
-	"change": "+24%",
+	"value": "82.0",
+	"change": "+23%",
 	"trend": [
 		{
 			"label": "2020-02-01",
@@ -34,11 +34,11 @@
 		},
 		{
 			"label": "2020-08-01",
-			"value": 69.11
+			"value": 69.12
 		},
 		{
 			"label": "2020-09-01",
-			"value": 70.99
+			"value": 70.98
 		},
 		{
 			"label": "2020-10-01",
@@ -50,7 +50,7 @@
 		},
 		{
 			"label": "2020-12-01",
-			"value": 87.86
+			"value": 87.85
 		},
 		{
 			"label": "2021-01-01",
@@ -58,7 +58,7 @@
 		},
 		{
 			"label": "2021-02-01",
-			"value": 98.02
+			"value": 98.01
 		},
 		{
 			"label": "2021-03-01",
@@ -70,7 +70,7 @@
 		},
 		{
 			"label": "2021-05-01",
-			"value": 125.62
+			"value": 125.63
 		},
 		{
 			"label": "2021-06-01",
@@ -94,7 +94,7 @@
 		},
 		{
 			"label": "2021-11-01",
-			"value": 193.74
+			"value": 193.73
 		},
 		{
 			"label": "2021-12-01",
@@ -126,7 +126,7 @@
 		},
 		{
 			"label": "2022-07-01",
-			"value": 211.27
+			"value": 211.26
 		},
 		{
 			"label": "2022-08-01",
@@ -134,11 +134,11 @@
 		},
 		{
 			"label": "2022-09-01",
-			"value": 180.29
+			"value": 180.28
 		},
 		{
 			"label": "2022-10-01",
-			"value": 168.08
+			"value": 168.07
 		},
 		{
 			"label": "2022-11-01",
@@ -162,7 +162,7 @@
 		},
 		{
 			"label": "2023-04-01",
-			"value": 99.5
+			"value": 99.51
 		},
 		{
 			"label": "2023-05-01",
@@ -174,7 +174,7 @@
 		},
 		{
 			"label": "2023-07-01",
-			"value": 82.6
+			"value": 82.59
 		},
 		{
 			"label": "2023-08-01",
@@ -202,7 +202,7 @@
 		},
 		{
 			"label": "2024-02-01",
-			"value": 71.09
+			"value": 71.08
 		},
 		{
 			"label": "2024-03-01",
@@ -214,7 +214,7 @@
 		},
 		{
 			"label": "2024-05-01",
-			"value": 69.21
+			"value": 69.2
 		},
 		{
 			"label": "2024-06-01",
@@ -294,11 +294,11 @@
 		},
 		{
 			"label": "2026-01-01",
-			"value": 67.21
+			"value": 67.22
 		},
 		{
 			"label": "2026-02-01",
-			"value": 69.41
+			"value": 69.43
 		},
 		{
 			"label": "2026-03-01",
@@ -306,31 +306,39 @@
 		},
 		{
 			"label": "2026-04-01",
-			"value": 72.76
+			"value": 73.08
 		},
 		{
 			"label": "2026-05-01",
-			"value": 72.94
+			"value": 73.26
 		},
 		{
 			"label": "2026-06-01",
-			"value": 73.41
+			"value": 73.67
 		},
 		{
 			"label": "2026-07-01",
-			"value": 73.46
+			"value": 73.76
 		},
 		{
 			"label": "2026-08-01",
-			"value": 75.15
+			"value": 75.46
 		},
 		{
 			"label": "2026-09-01",
-			"value": 74.87
+			"value": 75.14
 		},
 		{
-			"label": "2026-10-23",
-			"value": 80.8
+			"label": "2026-10-01",
+			"value": 78.6
+		},
+		{
+			"label": "2026-11-01",
+			"value": 81.97
+		},
+		{
+			"label": "2026-12-04",
+			"value": 82
 		}
 	],
 	"group": "Demand",
@@ -340,18 +348,18 @@
 	"fromHigh": "-65% from high",
 	"recent": [
 		100,
-		102.3,
-		103.7,
-		104.6,
-		108,
-		110,
+		100.9,
+		104.2,
+		106.1,
+		109.7,
+		109.9,
+		110.5,
+		110.7,
 		113.2,
-		113.5,
-		114.2,
-		114.3,
-		116.9,
-		116.5,
-		125.7
+		112.8,
+		117.9,
+		123,
+		123
 	],
 	"comparison": {
 		"name": "Federal funds rate (%)",
@@ -675,6 +683,14 @@
 			{
 				"label": "2026-09-01",
 				"value": 3.75
+			},
+			{
+				"label": "2026-10-01",
+				"value": 3.88
+			},
+			{
+				"label": "2026-11-01",
+				"value": 3.88
 			}
 		]
 	},
@@ -694,8 +710,8 @@
 		"points": [
 			"Postings peaked at 233.8 on Feb 28, 2022, weeks before the Federal Reserve began raising rates. The rate went from 0.08% to 5.33% by August 2023, which made it more expensive for companies to fund growth.",
 			"ChatGPT came out on Nov 30, 2022. By then postings were already 39% below their peak, so AI tools cannot explain that part of the fall.",
-			"On that day, software and all US postings were about level, at 142.5 and 146.7. Today software is 22% behind, at 80.8 against 103.7. AI could be part of that gap, but so could rates hitting software harder.",
-			"Postings kept falling after rates came down, to a low of 61.1 on May 17, 2025. They have since risen 32%, against -2% for all US postings, so the link to rates is not simple.",
+			"On that day, software and all US postings were about level, at 142.5 and 146.7. Today software is 24% behind, at 82.0 against 107.1. AI could be part of that gap, but so could rates hitting software harder.",
+			"Postings kept falling after rates came down, to a low of 61.1 on May 17, 2025. They have since risen 34%, against +1% for all US postings, so the link to rates is not simple.",
 			"Other causes overlap. Companies hired heavily during the pandemic, and from 2022 to 2024 a US tax rule made them spread software development costs over five years. A 2025 law restored immediate deductions for US development.",
 			"Recent graduates feel it more. Unemployment is 7.0% for computer science and 7.8% for computer engineering, against 4.2% for all majors, per the Federal Reserve Bank of New York. That is one year of data, so it does not show a trend and does not affect the score."
 		]

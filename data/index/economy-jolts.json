@@ -1,21 +1,21 @@
 {
-	"asOf": "2026-08",
+	"asOf": "2026-10",
 	"stats": [
 		{
 			"label": "Openings, 12-month average",
-			"value": "94K"
+			"value": "86K"
 		},
 		{
 			"label": "Hires, 12-month average",
-			"value": "74K"
+			"value": "80K"
 		},
 		{
 			"label": "Layoffs, 12-month average",
-			"value": "46K"
+			"value": "50K"
 		}
 	],
 	"findings": [
-		"Over the last 12 months, the US information sector averaged 94K openings, 74K hires and 46K layoffs a month."
+		"Over the last 12 months, the US information sector averaged 86K openings, 80K hires and 50K layoffs a month."
 	],
 	"tables": []
 }

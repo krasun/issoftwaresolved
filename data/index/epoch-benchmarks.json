@@ -7,7 +7,7 @@
 		},
 		{
 			"label": "MirrorCode, best",
-			"value": "79%"
+			"value": "99%"
 		},
 		{
 			"label": "DeepSWE, best",
@@ -15,12 +15,12 @@
 		},
 		{
 			"label": "FrontierSWE, best",
-			"value": "66%"
+			"value": "70%"
 		}
 	],
 	"findings": [
 		"The best SWE-bench Verified score is 83%, from claude-opus-4-7.",
-		"Top scores on the other coding benchmarks here run from 55% to 79%, so one benchmark does not settle the question."
+		"Top scores on the other coding benchmarks here run from 55% to 99%, so one benchmark does not settle the question."
 	],
 	"tables": [
 		{
@@ -38,8 +38,8 @@
 				],
 				[
 					"MirrorCode",
-					"79%",
-					"claude-opus-5-5"
+					"99%",
+					"claude-fable-5-2"
 				],
 				[
 					"DeepSWE",
@@ -48,8 +48,8 @@
 				],
 				[
 					"FrontierSWE",
-					"66%",
-					"gpt-6-astra"
+					"70%",
+					"claude-fable-5-2"
 				],
 				[
 					"FrontierCode",

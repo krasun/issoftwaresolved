@@ -12,7 +12,7 @@
 		"The registry launched in September 2025 and is in preview, so its data could be reset.",
 		"Older servers appear when they were first published here, not when they were built."
 	],
-	"checked": "2026-09",
+	"checked": "2026-11",
 	"role": "context",
 	"dataPolicy": "full-copy"
 }

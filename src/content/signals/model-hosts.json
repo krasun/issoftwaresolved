@@ -10,8 +10,8 @@
 		"The catalogue itself grew fast, so much of this rise is models.dev adding services, not new services appearing.",
 		"Models are matched across services by name, so the same model under different names counts separately. A listing does not show how much a service is used."
 	],
-	"value": "81",
-	"change": "+376%",
+	"value": "123",
+	"change": "+515%",
 	"trend": [
 		{
 			"label": "2025-07",
@@ -80,22 +80,26 @@
 		{
 			"label": "2026-11",
 			"value": 81
+		},
+		{
+			"label": "2026-12",
+			"value": 123
 		}
 	],
 	"recent": [
 		100,
-		117.6,
-		141.2,
-		194.1,
-		205.9,
-		241.2,
-		252.9,
-		276.5,
-		317.6,
-		364.7,
-		447.1,
-		458.8,
-		476.5
+		120,
+		165,
+		175,
+		205,
+		215,
+		235,
+		270,
+		310,
+		380,
+		390,
+		405,
+		615
 	],
 	"status": "More hosts",
 	"direction": "toward",
@@ -103,13 +107,13 @@
 	"fromHigh": "At its high",
 	"analysis": {
 		"title": "Most widely listed models",
-		"intro": "The catalogue itself grew from 57 to 237 services in a year, so the top model's share went from 30% to 34%.",
+		"intro": "The catalogue itself grew from 69 to 336 services in a year, so the top model's share went from 29% to 37%.",
 		"points": [
-			"GLM-5.3: 81 services.",
-			"GLM-5.2: 80 services.",
-			"Kimi K3: 77 services.",
-			"GLM-5.3-Flash: 77 services.",
-			"DeepSeek V4 Pro: 66 services."
+			"GLM 5.3: 123 services.",
+			"GLM 5.3 Flash: 122 services.",
+			"Kimi K3: 96 services.",
+			"DeepSeek V4.1 Flash: 92 services.",
+			"DeepSeek v4 Pro: 84 services."
 		]
 	}
 }

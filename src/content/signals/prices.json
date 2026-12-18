@@ -6,8 +6,8 @@
 	"metric": "US producer price index for software publishers",
 	"solvedIf": "Software keeps getting cheaper",
 	"trendLabel": "BLS index for software publishers, monthly.",
-	"value": "102.1",
-	"change": "+2%",
+	"value": "99.5",
+	"change": "-2%",
 	"trend": [
 		{
 			"label": "2017-01",
@@ -467,36 +467,44 @@
 		},
 		{
 			"label": "2026-07",
-			"value": 103.212
+			"value": 100.045
 		},
 		{
 			"label": "2026-08",
-			"value": 101.449
+			"value": 99.144
 		},
 		{
 			"label": "2026-09",
-			"value": 102.101
+			"value": 99.822
+		},
+		{
+			"label": "2026-10",
+			"value": 99.516
+		},
+		{
+			"label": "2026-11",
+			"value": 99.486
 		}
 	],
-	"status": "Rising",
-	"direction": "away",
+	"status": "Getting cheaper",
+	"direction": "toward",
 	"rule": "Rising when the price index is higher than a year before. Falling prices move toward solved.",
-	"fromHigh": "-1% from high",
+	"fromHigh": "-3% from high",
 	"recent": [
 		100,
-		103.1,
-		101.3,
-		100.9,
-		98.3,
-		98.4,
-		98.9,
-		99.8,
-		99.8,
-		99.9,
-		103.5,
-		101.7,
-		102.4
+		99.6,
+		97,
+		97.1,
+		97.6,
+		98.5,
+		98.5,
+		98.6,
+		99,
+		98.1,
+		98.8,
+		98.5,
+		98.4
 	],
 	"score": 0,
-	"scoreReason": "After inflation: Up 5% since ChatGPT launched."
+	"scoreReason": "After inflation: Up 2% since ChatGPT launched."
 }

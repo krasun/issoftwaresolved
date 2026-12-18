@@ -536,7 +536,7 @@
 			},
 			{
 				"label": "2026-02",
-				"value": 467626852976
+				"value": 484895190434
 			},
 			{
 				"label": "2026-03",
@@ -556,31 +556,39 @@
 			},
 			{
 				"label": "2026-07",
-				"value": 845655223002
+				"value": 861057554126
 			},
 			{
 				"label": "2026-08",
-				"value": 865642939279
+				"value": 897785526969
 			},
 			{
 				"label": "2026-09",
-				"value": 891584343633
+				"value": 1046954177655
+			},
+			{
+				"label": "2026-10",
+				"value": 1265331520371
+			},
+			{
+				"label": "2026-11",
+				"value": 1309729400787
 			}
 		]
 	},
-	"asOf": "2026-09",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "Downloads, 2026-09",
-			"value": "892B"
+			"label": "Downloads, 2026-11",
+			"value": "1310B"
 		},
 		{
 			"label": "Year over year",
-			"value": "+132%"
+			"value": "+230%"
 		}
 	],
 	"findings": [
-		"npm served 892 billion downloads in 2026-09, +132% on a year earlier. CI systems and AI agents inflate this, so it shows activity rather than human demand."
+		"npm served 1310 billion downloads in 2026-11, +230% on a year earlier. CI systems and AI agents inflate this, so it shows activity rather than human demand."
 	],
 	"tables": [
 		{

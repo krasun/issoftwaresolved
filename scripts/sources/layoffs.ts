@@ -38,10 +38,12 @@ const fail: (message: string) => never = (message) => {
 export const fetchLayoffs = async () => {
 	const page = await request(EMBED);
 	const html = await page.text();
-	const link = html.match(/urlWithParams: *"([^"]+)"/)?.[1] ?? fail('no data link on the tracker page');
+	const link = html.match(/urlWithParams *[:=] *"([^"]+)"/)?.[1] ?? fail('no data link on the tracker page');
 	const application = html.match(/"x-airtable-application-id":"([^"]+)"/)?.[1] ?? fail('no application id on the tracker page');
 	const cookie = page.headers.getSetCookie().map((value) => value.split(';')[0]).join('; ');
-	const response = await fetch(`https://airtable.com${JSON.parse(`"${link}"`)}`, {
+	// The page asks for MessagePack, which the signature does not cover, so ask for JSON instead.
+	const url = JSON.parse(`"${link}"`).replace(/(allowMsgpackOfResult(?:%22|")(?:%3A|:))true/, '$1false');
+	const response = await fetch(`https://airtable.com${url}`, {
 		headers: { cookie, 'x-airtable-application-id': application, 'x-requested-with': 'XMLHttpRequest', 'x-time-zone': 'UTC', 'x-user-locale': 'en' },
 	});
 	if (!response.ok) fail(`HTTP ${response.status}`);

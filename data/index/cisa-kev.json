@@ -1,27 +1,27 @@
 {
-	"asOf": "Oct 30, 2026",
+	"asOf": "Dec 17, 2026",
 	"stats": [
 		{
 			"label": "Vulnerabilities",
-			"value": 1766
+			"value": 1853
 		},
 		{
 			"label": "Last 12 months",
-			"value": 313
+			"value": 372
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 252
+			"value": 249
 		},
 		{
 			"label": "Linked to ransomware",
-			"value": 361
+			"value": 366
 		}
 	],
 	"findings": [
-		"313 vulnerabilities were added in the last 12 months, against 252 in the 12 months before: up 24%.",
-		"282 were added in 2026 by Oct 30, 2026, already more than the 245 added in all of 2025.",
-		"Microsoft is the most listed vendor, with 390 entries (22% of the catalog).",
+		"372 vulnerabilities were added in the last 12 months, against 249 in the 12 months before: up 49%.",
+		"369 were added in 2026 by Dec 17, 2026, already more than the 245 added in all of 2025.",
+		"Microsoft is the most listed vendor, with 396 entries (21% of the catalog).",
 		"20% of listed vulnerabilities are known to have been used in ransomware campaigns."
 	],
 	"tables": [
@@ -53,8 +53,8 @@
 					245
 				],
 				[
-					"2026 (to Oct 30, 2026)",
-					282
+					"2026 (to Dec 17, 2026)",
+					369
 				]
 			]
 		},
@@ -67,23 +67,23 @@
 			"rows": [
 				[
 					"Microsoft",
-					390
+					396
 				],
 				[
 					"Cisco",
-					102
+					106
 				],
 				[
 					"Apple",
-					95
+					98
 				],
 				[
 					"Adobe",
-					83
+					84
 				],
 				[
 					"Google",
-					76
+					78
 				],
 				[
 					"Oracle",
@@ -91,19 +91,19 @@
 				],
 				[
 					"Apache",
-					41
+					45
 				],
 				[
 					"Ivanti",
 					38
 				],
 				[
-					"Linux",
-					32
+					"Fortinet",
+					34
 				],
 				[
-					"Fortinet",
-					32
+					"Linux",
+					33
 				]
 			]
 		}

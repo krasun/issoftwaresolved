@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 146
+			"value": 97
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 214
+			"value": 255
 		},
 		{
 			"label": "Major or critical",
-			"value": 7
+			"value": 6
 		},
 		{
 			"label": "All time",
-			"value": 1572
+			"value": 1583
 		}
 	],
 	"findings": [
-		"Linode reported 146 incidents in the last 12 months against 214 in the 12 months before: down 32%.",
-		"7 of the last 146 were marked major or critical, which is 5%.",
+		"Linode reported 97 incidents in the last 12 months against 255 in the 12 months before: down 62%.",
+		"6 of the last 97 were marked major or critical, which is 6%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					86
+					97
 				]
 			]
 		}

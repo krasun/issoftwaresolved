@@ -1,22 +1,22 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "Programming share, 2026-10",
-			"value": "26%"
+			"label": "Programming share, 2026-11",
+			"value": "31%"
 		},
 		{
-			"label": "Coding app tokens, 2026-10",
-			"value": "205T"
+			"label": "Coding app tokens, 2026-11",
+			"value": "222T"
 		}
 	],
 	"findings": [
-		"About 26% of OpenRouter tokens in 2026-10 were estimated to be programming.",
-		"Ranked coding apps used 205T tokens in 2026-10."
+		"About 31% of OpenRouter tokens in 2026-11 were estimated to be programming.",
+		"Ranked coding apps used 222T tokens in 2026-11."
 	],
 	"tables": [
 		{
-			"title": "Most used coding apps, 2026-10",
+			"title": "Most used coding apps, 2026-11",
 			"columns": [
 				"App",
 				"Tokens"
@@ -24,23 +24,23 @@
 			"rows": [
 				[
 					"Hermes Agent",
-					"55T"
+					"57T"
 				],
 				[
 					"Claude Code",
-					"46T"
+					"47T"
 				],
 				[
 					"Kilo Code",
-					"26T"
+					"30T"
 				],
 				[
 					"Codex",
-					"15T"
+					"13T"
 				],
 				[
-					"Cline",
-					"14T"
+					"OpenClaw",
+					"12T"
 				]
 			]
 		}

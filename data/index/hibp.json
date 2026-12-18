@@ -1,26 +1,26 @@
 {
-	"asOf": "Oct 27, 2026",
+	"asOf": "Dec 12, 2026",
 	"stats": [
 		{
 			"label": "Verified breaches",
-			"value": 989
+			"value": 1003
 		},
 		{
 			"label": "Last 12 months",
-			"value": 131
+			"value": 133
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 94
+			"value": 92
 		},
 		{
 			"label": "Billion accounts",
-			"value": "13.2"
+			"value": "13.5"
 		}
 	],
 	"findings": [
-		"131 verified breaches were added in the last 12 months against 94 in the 12 months before: up 39%.",
-		"Breach counts and accounts move differently: 90 breaches with 2,849,713,686 accounts in 2025, 113 with 541,210,300 so far in 2026."
+		"133 verified breaches were added in the last 12 months against 92 in the 12 months before: up 45%.",
+		"Breach counts and accounts move differently: 90 breaches with 2,849,713,686 accounts in 2025, 127 with 835,244,409 so far in 2026."
 	],
 	"tables": [
 		{
@@ -67,9 +67,9 @@
 					"2,849,713,686"
 				],
 				[
-					"2026 (to Oct 27, 2026)",
-					113,
-					"541,210,300"
+					"2026 (to Dec 12, 2026)",
+					127,
+					"835,244,409"
 				]
 			]
 		}

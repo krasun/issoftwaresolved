@@ -6,28 +6,28 @@
 	"metric": "New public GitHub repos tagged mcp-server, latest full month",
 	"solvedIf": "AI models can reach almost any tool or service",
 	"trendLabel": "New public GitHub repos tagged mcp-server, per month, since MCP launched.",
-	"value": "7,639",
-	"change": "+1208%",
+	"value": "9,338",
+	"change": "+1480%",
 	"trend": [
 		{
 			"label": "2024-11",
-			"value": 25
+			"value": 31
 		},
 		{
 			"label": "2024-12",
-			"value": 86
+			"value": 90
 		},
 		{
 			"label": "2025-01",
-			"value": 81
+			"value": 86
 		},
 		{
 			"label": "2025-02",
-			"value": 124
+			"value": 132
 		},
 		{
 			"label": "2025-03",
-			"value": 546
+			"value": 566
 		},
 		{
 			"label": "2025-04",
@@ -35,91 +35,95 @@
 		},
 		{
 			"label": "2025-05",
-			"value": 646
+			"value": 656
 		},
 		{
 			"label": "2025-06",
-			"value": 738
+			"value": 762
 		},
 		{
 			"label": "2025-07",
-			"value": 640
+			"value": 658
 		},
 		{
 			"label": "2025-08",
-			"value": 594
+			"value": 612
 		},
 		{
 			"label": "2025-09",
-			"value": 523
+			"value": 542
 		},
 		{
 			"label": "2025-10",
-			"value": 584
+			"value": 603
 		},
 		{
 			"label": "2025-11",
-			"value": 579
+			"value": 591
 		},
 		{
 			"label": "2025-12",
-			"value": 652
+			"value": 675
 		},
 		{
 			"label": "2026-01",
-			"value": 896
+			"value": 955
 		},
 		{
 			"label": "2026-02",
-			"value": 1660
+			"value": 1733
 		},
 		{
 			"label": "2026-03",
-			"value": 3157
+			"value": 3204
 		},
 		{
 			"label": "2026-04",
-			"value": 3167
+			"value": 2907
 		},
 		{
 			"label": "2026-05",
-			"value": 3000
+			"value": 3048
 		},
 		{
 			"label": "2026-06",
-			"value": 3084
+			"value": 3160
 		},
 		{
 			"label": "2026-07",
-			"value": 3325
+			"value": 3138
 		},
 		{
 			"label": "2026-08",
-			"value": 3717
+			"value": 3352
 		},
 		{
 			"label": "2026-09",
-			"value": 5061
+			"value": 4871
 		},
 		{
 			"label": "2026-10",
-			"value": 7639
+			"value": 8354
+		},
+		{
+			"label": "2026-11",
+			"value": 9338
 		}
 	],
 	"recent": [
 		100,
-		99.1,
-		111.6,
-		153.4,
-		284.2,
-		540.6,
-		542.3,
-		513.7,
-		528.1,
-		569.3,
-		636.5,
-		866.6,
-		1308
+		114.2,
+		161.6,
+		293.2,
+		542.1,
+		491.9,
+		515.7,
+		534.7,
+		531,
+		567.2,
+		824.2,
+		1413.5,
+		1580
 	],
 	"status": "Expanding",
 	"direction": "away",

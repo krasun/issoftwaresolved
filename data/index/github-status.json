@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 277
+			"value": 292
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 183
+			"value": 197
 		},
 		{
 			"label": "Major or critical",
-			"value": 86
+			"value": 94
 		},
 		{
 			"label": "All time",
-			"value": 1875
+			"value": 1919
 		}
 	],
 	"findings": [
-		"GitHub reported 277 incidents in the last 12 months against 183 in the 12 months before: up 51%.",
-		"86 of the last 277 were marked major or critical, which is 31%.",
+		"GitHub reported 292 incidents in the last 12 months against 197 in the 12 months before: up 48%.",
+		"94 of the last 292 were marked major or critical, which is 32%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					248
+					292
 				]
 			]
 		}

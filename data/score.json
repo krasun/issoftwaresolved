@@ -1,16 +1,16 @@
 {
-	"score": 34,
+	"score": 36,
 	"verdict": "Not yet.",
 	"scoreRange": {
-		"low": 30,
-		"high": 40
+		"low": 31,
+		"high": 42
 	},
-	"withoutPushAdjustment": 32,
-	"weakestQuestion": 8,
+	"withoutPushAdjustment": 34,
+	"weakestQuestion": 7,
 	"areas": [
 		{
 			"name": "Can AI do the work?",
-			"score": 58,
+			"score": 56,
 			"signals": [
 				{
 					"id": "coding-benchmarks",
@@ -42,7 +42,7 @@
 					"weight": 1,
 					"href": "/signals/token-prices",
 					"name": "AI token prices",
-					"score": 47,
+					"score": 46,
 					"reason": "Down 88% since October 2023, when the data starts."
 				},
 				{
@@ -51,31 +51,31 @@
 					"source": "epoch-benchmarks",
 					"href": "/signals/task-cost",
 					"name": "Cost of a hard task",
-					"score": 33,
-					"reason": "About $99 of AI usage per FrontierSWE task for a near-top score, against a goal of $1."
+					"score": 26,
+					"reason": "About $169 of AI usage per FrontierSWE task for a near-top score, against a goal of $1."
 				}
 			]
 		},
 		{
 			"name": "Is it being used to build?",
 			"note": "This measures use, not whether the software works. Pushes and tokens can also grow through retries, longer reasoning or automation, so growth here is the weakest kind of evidence in the score.",
-			"score": 41,
+			"score": 45,
 			"signals": [
 				{
 					"id": "token-usage",
 					"weight": 1,
 					"href": "/signals/token-usage",
 					"name": "AI token usage",
-					"score": 85,
-					"reason": "353 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
+					"score": 89,
+					"reason": "476 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
 				},
 				{
 					"id": "coding-agents",
 					"weight": 1,
 					"href": "/signals/coding-agents",
 					"name": "Coding agent tokens",
-					"score": 79,
-					"reason": "227 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
+					"score": 80,
+					"reason": "246 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
 				},
 				{
 					"id": "code-activity",
@@ -86,58 +86,58 @@
 					"reason": "Up 201% since ChatGPT launched."
 				},
 				{
-					"id": "no-code-revenue",
-					"weight": 1,
-					"href": "/signals/no-code-revenue",
-					"name": "No-code revenue",
-					"score": 29,
-					"reason": "Up 94% since ChatGPT launched."
-				},
-				{
-					"id": "product-launches",
-					"weight": 0.25,
-					"href": "/signals/product-launches",
-					"name": "Product launches",
-					"score": 28,
-					"reason": "Uneed, DevHunt and Product Hunt launches combined: 7.0 times their February 2024 level by October 2026. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
-				},
-				{
 					"id": "programming-share",
 					"weight": 1,
 					"href": "/signals/programming-share",
 					"name": "Programming share of AI",
-					"score": 26,
-					"reason": "About 26% of OpenRouter tokens are programming."
+					"score": 31,
+					"reason": "About 31% of OpenRouter tokens are programming."
 				},
 				{
 					"id": "new-businesses",
 					"weight": 1,
 					"href": "/signals/new-businesses",
 					"name": "New tech businesses",
-					"score": 24,
-					"reason": "Up 74% since ChatGPT launched."
+					"score": 31,
+					"reason": "Up 104% since ChatGPT launched."
+				},
+				{
+					"id": "product-launches",
+					"weight": 0.25,
+					"href": "/signals/product-launches",
+					"name": "Product launches",
+					"score": 30,
+					"reason": "Uneed, DevHunt and Product Hunt launches combined: 7.9 times their February 2024 level by November 2026. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
 				},
 				{
 					"id": "ai-built-sites",
 					"weight": 0.25,
 					"href": "/signals/ai-built-sites",
 					"name": "AI-built sites",
-					"score": 17,
-					"reason": "3.2 times the sites of December 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
+					"score": 16,
+					"reason": "3.0 times the sites of December 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
 				},
 				{
 					"id": "agent-prs",
 					"weight": 1,
 					"href": "/signals/agent-prs",
 					"name": "AI pull requests",
-					"score": 5,
-					"reason": "4.7% of public pull requests clearly come from agents, and most agent work is hidden."
+					"score": 3,
+					"reason": "3.5% of public pull requests clearly come from agents, and most agent work is hidden."
+				},
+				{
+					"id": "no-code-revenue",
+					"weight": 1,
+					"href": "/signals/no-code-revenue",
+					"name": "No-code revenue",
+					"score": 0,
+					"reason": "Down NaN% since ChatGPT launched."
 				}
 			]
 		},
 		{
 			"name": "Are fewer people needed?",
-			"score": 30,
+			"score": 36,
 			"signals": [
 				{
 					"id": "stack-overflow",
@@ -160,8 +160,8 @@
 					"weight": 1,
 					"href": "/signals/tech-hiring",
 					"name": "Information sector openings",
-					"score": 40,
-					"reason": "Down 61% since ChatGPT launched."
+					"score": 44,
+					"reason": "Down 64% since ChatGPT launched."
 				},
 				{
 					"id": "jobs",
@@ -193,7 +193,7 @@
 					"href": "/signals/ai-company-jobs",
 					"name": "AI company hiring",
 					"score": 0,
-					"reason": "0 of 11 AI companies have stopped hiring engineers."
+					"reason": "0 of 9 AI companies have stopped hiring engineers."
 				},
 				{
 					"id": "outsourcing",
@@ -201,30 +201,30 @@
 					"href": "/signals/outsourcing",
 					"name": "Software outsourcing revenue",
 					"score": 0,
-					"reason": "After inflation: Up 4% since ChatGPT launched."
+					"reason": "After inflation: Down NaN% since ChatGPT launched."
 				}
 			]
 		},
 		{
 			"name": "Is software cheaper and more reliable?",
 			"note": "Money is compared with the economy and inflation, and failures with how much code is pushed. A rise scores 0%, which means no sign of change yet. AI agents may be inflating the number of pushes, which would make failures look rarer than they are, so each failure signal shows what it would score without that adjustment.",
-			"score": 8,
+			"score": 7,
 			"signals": [
-				{
-					"id": "security",
-					"weight": 1,
-					"href": "/signals/security",
-					"name": "Security",
-					"score": 25,
-					"reason": "Per git push: Down 44% since January 2024, when the data starts."
-				},
 				{
 					"id": "outages",
 					"weight": 1,
 					"href": "/signals/outages",
 					"name": "Major service outages",
-					"score": 23,
+					"score": 24,
 					"reason": "Per git push: Down 42% since December 2024, when the data starts."
+				},
+				{
+					"id": "security",
+					"weight": 1,
+					"href": "/signals/security",
+					"name": "Security",
+					"score": 20,
+					"reason": "Per git push: Down 38% since January 2024, when the data starts."
 				},
 				{
 					"id": "revenue",
@@ -232,7 +232,7 @@
 					"href": "/signals/revenue",
 					"name": "Revenue",
 					"score": 0,
-					"reason": "Against GDP: Up 24% since ChatGPT launched."
+					"reason": "Against GDP: Up 27% since ChatGPT launched."
 				},
 				{
 					"id": "prices",
@@ -240,7 +240,7 @@
 					"href": "/signals/prices",
 					"name": "Prices",
 					"score": 0,
-					"reason": "After inflation: Up 5% since ChatGPT launched."
+					"reason": "After inflation: Up 2% since ChatGPT launched."
 				},
 				{
 					"id": "bugs",
@@ -248,7 +248,7 @@
 					"href": "/signals/bugs",
 					"name": "Bugs",
 					"score": 0,
-					"reason": "Per git push: Up 23% since ChatGPT launched."
+					"reason": "Per git push: Up 41% since ChatGPT launched."
 				},
 				{
 					"id": "software-spending",
@@ -256,7 +256,7 @@
 					"href": "/signals/software-spending",
 					"name": "Business software spending",
 					"score": 0,
-					"reason": "Against real GDP: Up 28% since ChatGPT launched."
+					"reason": "Against real GDP: Up 31% since ChatGPT launched."
 				}
 			]
 		}
@@ -388,7 +388,7 @@
 		},
 		{
 			"date": "2025-08",
-			"score": 25
+			"score": 26
 		},
 		{
 			"date": "2025-09",
@@ -416,7 +416,7 @@
 		},
 		{
 			"date": "2026-03",
-			"score": 34
+			"score": 33
 		},
 		{
 			"date": "2026-04",
@@ -444,11 +444,15 @@
 		},
 		{
 			"date": "2026-10",
-			"score": 34
+			"score": 35
 		},
 		{
 			"date": "2026-11",
 			"score": 34
+		},
+		{
+			"date": "2026-12",
+			"score": 36
 		}
 	],
 	"checks": [
@@ -471,6 +475,10 @@
 		{
 			"date": "2026-11-07",
 			"score": 34
+		},
+		{
+			"date": "2026-12-18",
+			"score": 36
 		}
 	]
 }

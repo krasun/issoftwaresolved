@@ -12,7 +12,7 @@
 		"Codex is matched by its default branch name, codex/, which anyone can use.",
 		"Accounts and defaults change over time, so one agent's count can move for reasons other than usage."
 	],
-	"checked": "2026-10",
+	"checked": "2026-11",
 	"role": "headline",
 	"dataPolicy": "numbers-only"
 }

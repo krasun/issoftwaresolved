@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-11",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Median per 1M tokens",
-			"value": "$2.00"
+			"value": "$2.15"
 		},
 		{
 			"label": "Year over year",
-			"value": "-27%"
+			"value": "-22%"
 		},
 		{
 			"label": "Same models, unchanged",
-			"value": "71 of 79"
+			"value": "74 of 82"
 		},
 		{
 			"label": "Models compared",
-			"value": 259
+			"value": 272
 		}
 	],
 	"findings": [
-		"The median price went from $2.75 to $2.00 per million tokens between 2025-11 and 2026-11: -27%.",
-		"Of 79 models listed in both months, 71 kept their price, 4 got cheaper and 4 got more expensive."
+		"The median price went from $2.75 to $2.15 per million tokens between 2025-12 and 2026-12: -22%.",
+		"Of 82 models listed in both months, 74 kept their price, 4 got cheaper and 4 got more expensive."
 	],
 	"tables": [
 		{
@@ -62,9 +62,9 @@
 					256
 				],
 				[
-					"2026-11",
-					"$2.00",
-					259
+					"2026-12",
+					"$2.15",
+					272
 				]
 			]
 		}

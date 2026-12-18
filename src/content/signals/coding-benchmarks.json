@@ -11,7 +11,7 @@
 		"Scores differ widely between benchmarks, and models can be tuned for well-known tests. New models are not always tested right away, so the latest result can lag."
 	],
 	"value": "83%",
-	"change": "+12%",
+	"change": "+8%",
 	"trend": [
 		{
 			"label": "2024-11",
@@ -108,22 +108,30 @@
 		{
 			"label": "2026-10",
 			"value": 83
+		},
+		{
+			"label": "2026-11",
+			"value": 83
+		},
+		{
+			"label": "2026-12",
+			"value": 83
 		}
 	],
 	"recent": [
 		100,
-		104.1,
-		104.1,
-		104.1,
-		106.8,
-		106.8,
-		112.2,
-		112.2,
-		112.2,
-		112.2,
-		112.2,
-		112.2,
-		112.2
+		100,
+		102.6,
+		102.6,
+		107.8,
+		107.8,
+		107.8,
+		107.8,
+		107.8,
+		107.8,
+		107.8,
+		107.8,
+		107.8
 	],
 	"status": "Improving",
 	"direction": "toward",
@@ -133,9 +141,9 @@
 		"title": "Other public benchmarks",
 		"intro": "The best score depends heavily on the benchmark, so no single number settles this.",
 		"points": [
-			"MirrorCode: 79%, from claude-opus-5-5.",
+			"MirrorCode: 99%, from claude-fable-5-2.",
 			"DeepSWE: 74%, from gpt-6-astra.",
-			"FrontierSWE: 66%, from gpt-6-astra.",
+			"FrontierSWE: 70%, from claude-fable-5-2.",
 			"FrontierCode: 55%, from claude-opus-5-5.",
 			"METR estimates the longest task a model completes half the time at about 17 hours of human work, with a range of 8 to 55 hours."
 		]

@@ -1,21 +1,21 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "New repos, 2026-10",
-			"value": 7639
+			"label": "New repos, 2026-11",
+			"value": 9338
 		},
 		{
 			"label": "Year over year",
-			"value": "+1208%"
+			"value": "+1480%"
 		},
 		{
 			"label": "Repos created since 2024-11",
-			"value": 41320
+			"value": 50860
 		}
 	],
 	"findings": [
-		"7,639 repos tagged mcp-server were created in 2026-10, against 584 in 2025-10: +1208%.",
+		"9,338 repos tagged mcp-server were created in 2026-11, against 591 in 2025-11: +1480%.",
 		"This shows people are still building connections for AI models. It does not show that those servers work or get used."
 	],
 	"tables": [
@@ -27,52 +27,52 @@
 			],
 			"rows": [
 				[
-					"2025-11",
-					579
-				],
-				[
 					"2025-12",
-					652
+					675
 				],
 				[
 					"2026-01",
-					896
+					955
 				],
 				[
 					"2026-02",
-					1660
+					1733
 				],
 				[
 					"2026-03",
-					3157
+					3204
 				],
 				[
 					"2026-04",
-					3167
+					2907
 				],
 				[
 					"2026-05",
-					3000
+					3048
 				],
 				[
 					"2026-06",
-					3084
+					3160
 				],
 				[
 					"2026-07",
-					3325
+					3138
 				],
 				[
 					"2026-08",
-					3717
+					3352
 				],
 				[
 					"2026-09",
-					5061
+					4871
 				],
 				[
 					"2026-10",
-					7639
+					8354
+				],
+				[
+					"2026-11",
+					9338
 				]
 			]
 		}

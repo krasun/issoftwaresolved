@@ -700,5 +700,158 @@
 			"change": "+3423%",
 			"status": "Growing"
 		}
+	},
+	"2026-12-18": {
+		"agent-prs": {
+			"value": "1.3M",
+			"change": "+172%",
+			"status": "More agents"
+		},
+		"agent-tools": {
+			"value": "9,338",
+			"change": "+1480%",
+			"status": "Expanding"
+		},
+		"ai-built-sites": {
+			"value": "6,470",
+			"status": "Shrinking"
+		},
+		"ai-company-jobs": {
+			"value": "393",
+			"status": "Still hiring"
+		},
+		"bugs": {
+			"value": "112,545",
+			"change": "+144%",
+			"status": "More reported"
+		},
+		"code-activity": {
+			"value": "408M",
+			"change": "+95%",
+			"status": "Git pushes increased"
+		},
+		"coding-agents": {
+			"value": "222T",
+			"change": "+3084%",
+			"status": "Growing"
+		},
+		"coding-benchmarks": {
+			"value": "83%",
+			"change": "+8%",
+			"status": "Improving"
+		},
+		"coding-plans": {
+			"value": "16",
+			"change": "+700%",
+			"status": "More plans"
+		},
+		"jobs": {
+			"value": "82.0",
+			"change": "+23%",
+			"status": "Recovering"
+		},
+		"layoffs": {
+			"value": "108K",
+			"change": "+205%",
+			"status": "More AI cuts"
+		},
+		"model-hosts": {
+			"value": "123",
+			"change": "+515%",
+			"status": "More hosts"
+		},
+		"model-opinions": {
+			"value": "20%",
+			"status": "Say not yet"
+		},
+		"new-businesses": {
+			"value": "16,185",
+			"change": "+54%",
+			"status": "More applications"
+		},
+		"no-code-revenue": {
+			"value": "$13.5B",
+			"change": "+27%",
+			"status": "Still growing"
+		},
+		"open-models": {
+			"value": "4 months",
+			"status": "Falling behind"
+		},
+		"outages": {
+			"value": "1,626",
+			"change": "+8%",
+			"status": "More incidents"
+		},
+		"outsourcing": {
+			"value": "$118B",
+			"change": "+7%",
+			"status": "Still growing"
+		},
+		"prices": {
+			"value": "99.5",
+			"change": "-2%",
+			"status": "Getting cheaper"
+		},
+		"product-launches": {
+			"value": "941",
+			"change": "+159%",
+			"status": "More launches"
+		},
+		"programming-share": {
+			"value": "31%",
+			"change": "-17%",
+			"status": "Falling"
+		},
+		"revenue": {
+			"value": "$192B",
+			"change": "+15%",
+			"status": "Still growing"
+		},
+		"security": {
+			"value": "372",
+			"change": "+49%",
+			"status": "Getting worse"
+		},
+		"sentiment": {
+			"value": "7%",
+			"status": "Skeptical"
+		},
+		"software-spending": {
+			"value": "$1013B",
+			"change": "+16%",
+			"status": "Still rising"
+		},
+		"stack-overflow": {
+			"value": "725",
+			"change": "-86%",
+			"status": "Asking less"
+		},
+		"task-cost": {
+			"value": "$169"
+		},
+		"task-length": {
+			"value": "17 hours"
+		},
+		"tech-hiring": {
+			"value": "86K",
+			"change": "-30%",
+			"status": "Hiring less"
+		},
+		"tech-output": {
+			"value": "151.2",
+			"change": "+14%",
+			"status": "More per worker"
+		},
+		"token-prices": {
+			"value": "$2.15",
+			"change": "-22%",
+			"status": "Getting cheaper"
+		},
+		"token-usage": {
+			"value": "1,061T",
+			"change": "+3893%",
+			"status": "Growing"
+		}
 	}
 }

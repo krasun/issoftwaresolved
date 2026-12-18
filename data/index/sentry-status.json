@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 46
+			"value": 64
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 65
+			"value": 60
 		},
 		{
 			"label": "Major or critical",
-			"value": 25
+			"value": 26
 		},
 		{
 			"label": "All time",
-			"value": 404
+			"value": 401
 		}
 	],
 	"findings": [
-		"Sentry reported 46 incidents in the last 12 months against 65 in the 12 months before: down 29%.",
-		"25 of the last 46 were marked major or critical, which is 54%.",
+		"Sentry reported 64 incidents in the last 12 months against 60 in the 12 months before: up 7%.",
+		"26 of the last 64 were marked major or critical, which is 41%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					39
+					64
 				]
 			]
 		}

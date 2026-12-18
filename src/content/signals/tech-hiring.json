@@ -10,8 +10,8 @@
 		"This is the whole US information sector, including telecoms, publishing, film and broadcasting, not just software. For software roles, see the Jobs signal.",
 		"Hiring also moves with the economy and interest rates, not only AI."
 	],
-	"value": "94K",
-	"change": "-26%",
+	"value": "86K",
+	"change": "-30%",
 	"trend": [
 		{
 			"label": "2019-12",
@@ -335,37 +335,45 @@
 		},
 		{
 			"label": "2026-08",
-			"value": 94
+			"value": 91
+		},
+		{
+			"label": "2026-09",
+			"value": 89
+		},
+		{
+			"label": "2026-10",
+			"value": 86
 		}
 	],
 	"recent": [
 		100,
-		100,
-		96.1,
-		94.5,
-		94.5,
-		94.5,
-		91.4,
-		89.1,
-		85.2,
-		82.8,
-		80.5,
-		74.2,
-		73.4
+		98.4,
+		98.4,
+		98.4,
+		95.1,
+		92.7,
+		88.6,
+		86.2,
+		83.7,
+		77.2,
+		74,
+		72.4,
+		69.9
 	],
 	"status": "Hiring less",
 	"direction": "toward",
 	"rule": "Hiring more when average openings are higher than a year before.",
-	"fromHigh": "-61% from high",
+	"fromHigh": "-64% from high",
 	"analysis": {
 		"title": "How this fits with Jobs",
 		"intro": "Both show a big fall since 2022. They differ over the last year because they measure different things.",
 		"points": [
-			"Since ChatGPT launched, average openings here are down 61%, and Indeed's software postings are down 48%.",
-			"The Jobs signal counts software roles on Indeed, up 24% in a year. This one covers the whole sector, including telecoms, publishing and media, and averages 12 noisy months, so it reacts more slowly.",
-			"The sector averaged 74K hires and 46K layoffs a month over the same 12 months."
+			"Since ChatGPT launched, average openings here are down 64%, and Indeed's software postings are down 47%.",
+			"The Jobs signal counts software roles on Indeed, up 23% in a year. This one covers the whole sector, including telecoms, publishing and media, and averages 12 noisy months, so it reacts more slowly.",
+			"The sector averaged 80K hires and 50K layoffs a month over the same 12 months."
 		]
 	},
-	"score": 40,
-	"scoreReason": "Down 61% since ChatGPT launched."
+	"score": 44,
+	"scoreReason": "Down 64% since ChatGPT launched."
 }

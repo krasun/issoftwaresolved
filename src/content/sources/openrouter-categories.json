@@ -6,7 +6,7 @@
 	"about": "OpenRouter estimates tokens by use case from sampled traffic, and ranks apps by tokens. We show monthly totals.",
 	"license": "CC BY 4.0",
 	"licenseUrl": "https://openrouter.ai/docs/cookbook/administration/data-api",
-	"attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-01T09:28:31.358Z. Licensed under CC BY 4.0.",
+	"attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-18T12:19:22.645Z. Licensed under CC BY 4.0.",
 	"limitations": [
 		"It only covers public traffic through OpenRouter.",
 		"Programming totals are estimates from a sample.",
@@ -14,5 +14,5 @@
 	],
 	"dataPolicy": "full-copy",
 	"role": "headline",
-	"checked": "2026-10"
+	"checked": "2026-11"
 }

@@ -4,148 +4,156 @@
 	"question": "Are we still getting pwned?",
 	"metric": "Added to CISA's exploited list, last 12 months",
 	"solvedIf": "Exploited vulnerabilities trend toward zero",
-	"value": "313",
-	"change": "+24%",
+	"value": "372",
+	"change": "+49%",
 	"trend": [
 		{
-			"label": "2024-01-14",
-			"value": 196
-		},
-		{
-			"label": "2024-02-13",
-			"value": 203
-		},
-		{
-			"label": "2024-03-14",
-			"value": 195
-		},
-		{
-			"label": "2024-04-13",
-			"value": 184
-		},
-		{
-			"label": "2024-05-13",
-			"value": 174
-		},
-		{
-			"label": "2024-06-12",
-			"value": 176
-		},
-		{
-			"label": "2024-07-12",
-			"value": 159
-		},
-		{
-			"label": "2024-08-11",
-			"value": 162
-		},
-		{
-			"label": "2024-09-10",
-			"value": 178
-		},
-		{
-			"label": "2024-10-10",
-			"value": 174
-		},
-		{
-			"label": "2024-11-09",
-			"value": 180
-		},
-		{
-			"label": "2024-12-09",
-			"value": 177
-		},
-		{
-			"label": "2025-01-08",
-			"value": 182
-		},
-		{
-			"label": "2025-02-07",
+			"label": "2024-01-02",
 			"value": 189
 		},
 		{
-			"label": "2025-03-09",
-			"value": 200
+			"label": "2024-02-01",
+			"value": 203
 		},
 		{
-			"label": "2025-04-08",
-			"value": 222
+			"label": "2024-03-02",
+			"value": 198
 		},
 		{
-			"label": "2025-05-08",
-			"value": 231
+			"label": "2024-04-01",
+			"value": 190
 		},
 		{
-			"label": "2025-06-07",
-			"value": 242
+			"label": "2024-05-01",
+			"value": 181
 		},
 		{
-			"label": "2025-07-07",
-			"value": 251
+			"label": "2024-05-31",
+			"value": 178
 		},
 		{
-			"label": "2025-08-06",
-			"value": 253
+			"label": "2024-06-30",
+			"value": 163
 		},
 		{
-			"label": "2025-09-05",
-			"value": 251
+			"label": "2024-07-30",
+			"value": 161
 		},
 		{
-			"label": "2025-10-05",
-			"value": 241
+			"label": "2024-08-29",
+			"value": 172
 		},
 		{
-			"label": "2025-11-04",
+			"label": "2024-09-28",
+			"value": 175
+		},
+		{
+			"label": "2024-10-28",
+			"value": 179
+		},
+		{
+			"label": "2024-11-27",
+			"value": 183
+		},
+		{
+			"label": "2024-12-27",
+			"value": 185
+		},
+		{
+			"label": "2025-01-26",
+			"value": 180
+		},
+		{
+			"label": "2025-02-25",
+			"value": 198
+		},
+		{
+			"label": "2025-03-27",
+			"value": 218
+		},
+		{
+			"label": "2025-04-26",
+			"value": 221
+		},
+		{
+			"label": "2025-05-26",
+			"value": 238
+		},
+		{
+			"label": "2025-06-25",
+			"value": 247
+		},
+		{
+			"label": "2025-07-25",
 			"value": 252
 		},
 		{
-			"label": "2025-12-04",
-			"value": 240
-		},
-		{
-			"label": "2026-01-03",
+			"label": "2025-08-24",
 			"value": 245
 		},
 		{
-			"label": "2026-02-02",
+			"label": "2025-09-23",
+			"value": 235
+		},
+		{
+			"label": "2025-10-23",
 			"value": 248
 		},
 		{
-			"label": "2026-03-04",
-			"value": 242
+			"label": "2025-11-22",
+			"value": 241
 		},
 		{
-			"label": "2026-04-03",
+			"label": "2025-12-22",
+			"value": 246
+		},
+		{
+			"label": "2026-01-21",
+			"value": 239
+		},
+		{
+			"label": "2026-02-20",
+			"value": 251
+		},
+		{
+			"label": "2026-03-22",
 			"value": 244
 		},
 		{
-			"label": "2026-05-03",
-			"value": 256
-		},
-		{
-			"label": "2026-06-02",
+			"label": "2026-04-21",
 			"value": 254
 		},
 		{
-			"label": "2026-07-02",
-			"value": 257
+			"label": "2026-05-21",
+			"value": 251
 		},
 		{
-			"label": "2026-08-01",
+			"label": "2026-06-20",
+			"value": 256
+		},
+		{
+			"label": "2026-07-20",
 			"value": 265
 		},
 		{
-			"label": "2026-08-31",
-			"value": 281
+			"label": "2026-08-19",
+			"value": 271
 		},
 		{
-			"label": "2026-09-30",
-			"value": 308
+			"label": "2026-09-18",
+			"value": 302
 		},
 		{
-			"label": "2026-10-30",
-			"value": 313
+			"label": "2026-10-18",
+			"value": 307
+		},
+		{
+			"label": "2026-11-17",
+			"value": 322
+		},
+		{
+			"label": "2026-12-17",
+			"value": 372
 		}
 	],
 	"trendLabel": "Rolling 12-month total, with one point per month.",
@@ -156,165 +164,173 @@
 	"fromHigh": "At its high",
 	"recent": [
 		100,
-		95.2,
 		97.2,
-		98.4,
-		96,
-		96.8,
-		101.6,
-		100.8,
 		102,
-		105.2,
-		111.5,
-		122.2,
-		124.2
+		99.2,
+		103.3,
+		102,
+		104.1,
+		107.7,
+		110.2,
+		122.8,
+		124.8,
+		130.9,
+		151.2
 	],
-	"score": 25,
-	"scoreReason": "Per git push: Down 44% since January 2024, when the data starts.",
+	"score": 20,
+	"scoreReason": "Per git push: Down 38% since January 2024, when the data starts.",
 	"caution": [
 		"The data behind this score starts in January 2024, so it misses the first 14 months after ChatGPT launched.",
-		"Since January 2024: the count is up 52%, down 44% per git push (what the score uses) and down 16% per developer. If AI agents make pushes grow without making software more reliable, the per-push reading flatters this signal.",
-		"Without the git push adjustment, this signal would score 0% instead of 25%."
+		"Since January 2024: the count is up 70%, down 38% per git push (what the score uses) and down 6% per developer. If AI agents make pushes grow without making software more reliable, the per-push reading flatters this signal.",
+		"Without the git push adjustment, this signal would score 0% instead of 20%."
 	],
 	"chartNote": "The solid line is the count. The dashed line is what the score uses: the same count divided by git pushes, with the starting month of the score set to 100. Pushes have grown faster than failures, so the dashed line can fall while the count rises.",
 	"comparison": {
 		"name": "Per git push (January 2024 = 100)",
 		"trend": [
 			{
-				"label": "2024-01-14",
+				"label": "2024-01-02",
 				"value": 100
 			},
 			{
-				"label": "2024-02-13",
+				"label": "2024-02-01",
 				"value": 97.5
 			},
 			{
-				"label": "2024-03-14",
+				"label": "2024-03-02",
 				"value": 91.4
 			},
 			{
-				"label": "2024-04-13",
+				"label": "2024-04-01",
 				"value": 86.6
 			},
 			{
-				"label": "2024-05-13",
+				"label": "2024-05-01",
 				"value": 85.6
 			},
 			{
-				"label": "2024-06-12",
+				"label": "2024-05-31",
+				"value": 85.6
+			},
+			{
+				"label": "2024-06-30",
 				"value": 75.8
 			},
 			{
-				"label": "2024-07-12",
+				"label": "2024-07-30",
 				"value": 74.9
 			},
 			{
-				"label": "2024-08-11",
+				"label": "2024-08-29",
 				"value": 80
 			},
 			{
-				"label": "2024-09-10",
+				"label": "2024-09-28",
 				"value": 85.7
 			},
 			{
-				"label": "2024-10-10",
+				"label": "2024-10-28",
 				"value": 85.2
 			},
 			{
-				"label": "2024-11-09",
+				"label": "2024-11-27",
 				"value": 87.1
 			},
 			{
-				"label": "2024-12-09",
+				"label": "2024-12-27",
 				"value": 81.6
 			},
 			{
-				"label": "2025-01-08",
+				"label": "2025-01-26",
 				"value": 78.5
 			},
 			{
-				"label": "2025-02-07",
+				"label": "2025-02-25",
 				"value": 86.4
 			},
 			{
-				"label": "2025-03-09",
+				"label": "2025-03-27",
 				"value": 90.7
 			},
 			{
-				"label": "2025-04-08",
+				"label": "2025-04-26",
 				"value": 92.8
 			},
 			{
-				"label": "2025-05-08",
+				"label": "2025-05-26",
 				"value": 96.9
 			},
 			{
-				"label": "2025-06-07",
+				"label": "2025-06-25",
 				"value": 86.2
 			},
 			{
-				"label": "2025-07-07",
+				"label": "2025-07-25",
 				"value": 88.3
 			},
 			{
-				"label": "2025-08-06",
+				"label": "2025-08-24",
 				"value": 86.9
 			},
 			{
-				"label": "2025-09-05",
+				"label": "2025-09-23",
 				"value": 81.5
 			},
 			{
-				"label": "2025-10-05",
+				"label": "2025-10-23",
 				"value": 86.3
 			},
 			{
-				"label": "2025-11-04",
+				"label": "2025-11-22",
 				"value": 82.5
 			},
 			{
-				"label": "2025-12-04",
+				"label": "2025-12-22",
 				"value": 73.1
 			},
 			{
-				"label": "2026-01-03",
+				"label": "2026-01-21",
 				"value": 74
 			},
 			{
-				"label": "2026-02-02",
+				"label": "2026-02-20",
 				"value": 74.3
 			},
 			{
-				"label": "2026-03-04",
+				"label": "2026-03-22",
 				"value": 55.9
 			},
 			{
-				"label": "2026-04-03",
+				"label": "2026-04-21",
 				"value": 59.6
 			},
 			{
-				"label": "2026-05-03",
+				"label": "2026-05-21",
 				"value": 58.9
 			},
 			{
-				"label": "2026-06-02",
+				"label": "2026-06-20",
 				"value": 46.8
 			},
 			{
-				"label": "2026-07-02",
+				"label": "2026-07-20",
 				"value": 47.9
 			},
 			{
-				"label": "2026-08-01",
+				"label": "2026-08-19",
 				"value": 50.7
 			},
 			{
-				"label": "2026-08-31",
-				"value": 50.7
-			},
-			{
-				"label": "2026-09-30",
+				"label": "2026-09-18",
 				"value": 55.6
+			},
+			{
+				"label": "2026-10-18",
+				"value": 56.5
+			},
+			{
+				"label": "2026-11-17",
+				"value": 62.5
 			}
 		]
 	}

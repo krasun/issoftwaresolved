@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 50
+			"value": 45
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 25
+			"value": 29
 		},
 		{
 			"label": "Major or critical",
-			"value": 39
+			"value": 36
 		},
 		{
 			"label": "All time",
-			"value": 421
+			"value": 422
 		}
 	],
 	"findings": [
-		"Discord reported 50 incidents in the last 12 months against 25 in the 12 months before: up 100%.",
-		"39 of the last 50 were marked major or critical, which is 78%.",
+		"Discord reported 45 incidents in the last 12 months against 29 in the 12 months before: up 55%.",
+		"36 of the last 45 were marked major or critical, which is 80%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					44
+					45
 				]
 			]
 		}

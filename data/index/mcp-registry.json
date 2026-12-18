@@ -1,21 +1,21 @@
 {
-	"asOf": "2026-09",
+	"asOf": "2026-11",
 	"stats": [
 		{
 			"label": "Servers",
-			"value": 54075
+			"value": 97354
 		},
 		{
-			"label": "First published, 2026-09",
-			"value": 11858
+			"label": "First published, 2026-11",
+			"value": 25278
 		},
 		{
 			"label": "Entries, including versions",
-			"value": 201941
+			"value": 367061
 		}
 	],
 	"findings": [
-		"The registry lists 54,075 servers. 11,858 were first published in 2026-09.",
+		"The registry lists 97,354 servers. 25,278 were first published in 2026-11.",
 		"Publishing here is optional, so growth also reflects people adopting the registry."
 	],
 	"tables": [
@@ -28,55 +28,63 @@
 			"rows": [
 				[
 					"2025-09",
-					456
+					439
 				],
 				[
 					"2025-10",
-					297
+					281
 				],
 				[
 					"2025-11",
-					173
+					166
 				],
 				[
 					"2025-12",
-					277
+					260
 				],
 				[
 					"2026-01",
-					390
+					369
 				],
 				[
 					"2026-02",
-					1155
+					1102
 				],
 				[
 					"2026-03",
-					1940
+					1879
 				],
 				[
 					"2026-04",
-					2547
+					2505
 				],
 				[
 					"2026-05",
-					3023
+					2973
 				],
 				[
 					"2026-06",
-					3851
+					3784
 				],
 				[
 					"2026-07",
-					5077
+					5002
 				],
 				[
 					"2026-08",
-					6525
+					6479
 				],
 				[
 					"2026-09",
-					11858
+					11779
+				],
+				[
+					"2026-10",
+					16140
+				],
+				[
+					"2026-11",
+					25278
 				]
 			]
 		}

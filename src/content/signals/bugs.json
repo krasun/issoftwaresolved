@@ -8,11 +8,11 @@
 	"trendLabel": "New published vulnerabilities, rolling 12 months, one point per month.",
 	"caution": [
 		"This counts reported vulnerabilities, not all bugs. More software and better detection, including by AI, also raise the count.",
-		"Since ChatGPT launched: the count is up 300%, up 23% per git push (what the score uses) and up 68% per developer. If AI agents make pushes grow without making software more reliable, the per-push reading flatters this signal.",
+		"Since ChatGPT launched: the count is up 358%, up 41% per git push (what the score uses) and up 92% per developer. If AI agents make pushes grow without making software more reliable, the per-push reading flatters this signal.",
 		"This signal scores 0% with or without the git push adjustment."
 	],
-	"value": "98,371",
-	"change": "+109%",
+	"value": "112,545",
+	"change": "+144%",
 	"trend": [
 		{
 			"label": "2019-12",
@@ -300,74 +300,78 @@
 		},
 		{
 			"label": "2025-11",
-			"value": 46091
+			"value": 46090
 		},
 		{
 			"label": "2025-12",
-			"value": 48151
+			"value": 48150
 		},
 		{
 			"label": "2026-01",
-			"value": 48178
+			"value": 48177
 		},
 		{
 			"label": "2026-02",
-			"value": 49121
+			"value": 49120
 		},
 		{
 			"label": "2026-03",
-			"value": 51357
+			"value": 51355
 		},
 		{
 			"label": "2026-04",
-			"value": 53133
+			"value": 53130
 		},
 		{
 			"label": "2026-05",
-			"value": 56089
+			"value": 56086
 		},
 		{
 			"label": "2026-06",
-			"value": 60350
+			"value": 60347
 		},
 		{
 			"label": "2026-07",
-			"value": 66344
+			"value": 66340
 		},
 		{
 			"label": "2026-08",
-			"value": 74972
+			"value": 74966
 		},
 		{
 			"label": "2026-09",
-			"value": 85584
+			"value": 85568
 		},
 		{
 			"label": "2026-10",
-			"value": 98371
+			"value": 98337
+		},
+		{
+			"label": "2026-11",
+			"value": 112545
 		}
 	],
 	"recent": [
 		100,
-		97.8,
-		102.2,
-		102.2,
-		104.2,
-		109,
-		112.7,
-		119,
-		128.1,
-		140.8,
-		159.1,
-		181.6,
-		208.7
+		104.5,
+		104.5,
+		106.6,
+		111.4,
+		115.3,
+		121.7,
+		130.9,
+		143.9,
+		162.7,
+		185.7,
+		213.4,
+		244.2
 	],
 	"status": "More reported",
 	"direction": "away",
 	"rule": "More reported when more vulnerabilities are published than in the 12 months before.",
 	"fromHigh": "At its high",
 	"score": 0,
-	"scoreReason": "Per git push: Up 23% since ChatGPT launched.",
+	"scoreReason": "Per git push: Up 41% since ChatGPT launched.",
 	"chartNote": "The solid line is the count. The dashed line is what the score uses: the same count divided by git pushes, with the starting month of the score set to 100. Pushes have grown faster than failures, so the dashed line can fall while the count rises.",
 	"comparison": {
 		"name": "Per git push (November 2022 = 100)",
@@ -691,6 +695,10 @@
 			{
 				"label": "2026-10",
 				"value": 123.2
+			},
+			{
+				"label": "2026-11",
+				"value": 141
 			}
 		]
 	}

@@ -1,21 +1,21 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "Launches, 2026-10",
-			"value": 851
+			"label": "Launches, 2026-11",
+			"value": 941
 		},
 		{
 			"label": "Year over year",
-			"value": "+179%"
+			"value": "+159%"
 		},
 		{
 			"label": "Since 2024-02",
-			"value": 12069
+			"value": 12780
 		}
 	],
 	"findings": [
-		"851 products launched in 2026-10, against 305 in 2025-10: +179%.",
+		"941 products launched in 2026-11, against 364 in 2025-11: +159%.",
 		"This is one launch site, so its growth may reflect the site itself rather than more software being built.",
 		"Launches count still-published products by launch date. Relaunches move products to their later launch month. Months use America/Los_Angeles.",
 		"Submissions enter the waiting line; declines count moderation decisions, including repeated declines. These are different monthly populations, so their ratios are not acceptance or rejection rates.",
@@ -33,87 +33,87 @@
 			],
 			"rows": [
 				[
-					"2025-11",
-					"—",
-					382,
-					"—",
-					"Unavailable"
-				],
-				[
 					"2025-12",
 					"—",
-					410,
+					409,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-01",
 					"—",
-					390,
+					388,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-02",
 					"—",
-					352,
+					349,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-03",
 					"—",
-					369,
+					365,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-04",
 					"—",
-					384,
+					383,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-05",
 					"—",
-					473,
+					446,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-06",
 					"—",
-					577,
+					549,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-07",
 					"—",
-					662,
+					657,
 					"—",
 					"Unavailable"
 				],
 				[
 					"2026-08",
 					4695,
-					673,
+					669,
 					685,
 					"Estimated"
 				],
 				[
 					"2026-09",
 					5397,
-					841,
+					834,
 					1106,
 					"Estimated"
 				],
 				[
 					"2026-10",
 					11150,
-					851,
+					841,
 					2123,
+					"Estimated"
+				],
+				[
+					"2026-11",
+					14072,
+					941,
+					6728,
 					"Estimated"
 				]
 			]

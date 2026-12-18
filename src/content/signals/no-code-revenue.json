@@ -61,6 +61,6 @@
 	"direction": "toward",
 	"rule": "Still growing when combined revenue is higher than the year before.",
 	"fromHigh": "At its high",
-	"score": 29,
-	"scoreReason": "Up 94% since ChatGPT launched."
+	"score": 0,
+	"scoreReason": "Down NaN% since ChatGPT launched."
 }

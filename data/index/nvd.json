@@ -1,28 +1,28 @@
 {
-	"asOf": "Nov 1, 2026",
+	"asOf": "Dec 18, 2026",
 	"stats": [
 		{
 			"label": "CVEs",
-			"value": 398763
+			"value": 430168
 		},
 		{
 			"label": "Last 12 months",
-			"value": 98363
+			"value": 123137
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 46923
+			"value": 47287
 		},
 		{
 			"label": "Critical in 2026",
-			"value": "11%"
+			"value": "10%"
 		}
 	],
 	"findings": [
-		"98,363 CVEs were published in the last 12 months against 46,923 in the 12 months before: up 110%.",
-		"89,885 were published in 2026 by Nov 1, 2026, against 48,151 in all of 2025.",
-		"The share rated critical moved from 10% in 2024 to 11% in 2026.",
-		"CWE-79 is the most reported weakness since 2025, with 16,187 CVEs."
+		"123,137 CVEs were published in the last 12 months against 47,287 in the 12 months before: up 160%.",
+		"121,291 were published in 2026 by Dec 18, 2026, against 48,150 in all of 2025.",
+		"The share rated critical moved from 10% in 2024 to 10% in 2026.",
+		"CWE-79 is the most reported weakness since 2025, with 19,092 CVEs."
 	],
 	"tables": [
 		{
@@ -58,11 +58,11 @@
 				],
 				[
 					"2025",
-					48151
+					48150
 				],
 				[
-					"2026 (to Nov 1, 2026)",
-					89885
+					"2026 (to Dec 18, 2026)",
+					121291
 				]
 			]
 		},
@@ -75,23 +75,23 @@
 			"rows": [
 				[
 					"CWE-79",
-					16187
-				],
-				[
-					"CWE-89",
-					8045
+					19092
 				],
 				[
 					"CWE-862",
-					7233
+					9241
+				],
+				[
+					"CWE-89",
+					8803
 				],
 				[
 					"CWE-284",
-					5738
+					6552
 				],
 				[
-					"CWE-74",
-					4466
+					"CWE-416",
+					5817
 				]
 			]
 		}

@@ -44,5 +44,43 @@
 			"open": 67,
 			"engineering": 5
 		}
+	},
+	"2026-12-18": {
+		"OpenAI": {
+			"open": 892,
+			"engineering": 163
+		},
+		"Anthropic": {
+			"open": 719,
+			"engineering": 91
+		},
+		"Mistral": {
+			"open": 292,
+			"engineering": 21
+		},
+		"Cohere": {
+			"open": 130,
+			"engineering": 24
+		},
+		"Perplexity": {
+			"open": 152,
+			"engineering": 56
+		},
+		"Cognition": {
+			"open": 182,
+			"engineering": 4
+		},
+		"Replit": {
+			"open": 33,
+			"engineering": 9
+		},
+		"Lovable": {
+			"open": 78,
+			"engineering": 17
+		},
+		"Factory": {
+			"open": 81,
+			"engineering": 8
+		}
 	}
 }

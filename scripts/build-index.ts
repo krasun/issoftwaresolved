@@ -1050,7 +1050,10 @@ await writeJson(AI_JOBS_HISTORY, aiJobsHistory);
 const aiJobsRows = Object.entries(aiJobs.companies).sort((a, b) => b[1].engineering - a[1].engineering);
 const aiJobsLatest = aiJobsTotal(aiJobs.companies);
 const aiJobsHiring = aiJobsRows.filter(([, { engineering }]) => engineering > 0);
-const aiJobsTrend = Object.keys(aiJobsHistory).sort().map((date) => aiJobsTotal(aiJobsHistory[date]));
+// The trend only counts companies in every snapshot, so a board that closes or joins doesn't move it.
+const aiJobsDates = Object.keys(aiJobsHistory).sort();
+const aiJobsTracked = Object.keys(aiJobs.companies).filter((name) => aiJobsDates.every((date) => name in aiJobsHistory[date]));
+const aiJobsTrend = aiJobsDates.map((date) => aiJobsTracked.reduce((sum, name) => sum + aiJobsHistory[date][name].engineering, 0));
 
 await writeJson('data/index/ai-company-jobs.json', {
 	asOf: formatDate(aiJobs.date),

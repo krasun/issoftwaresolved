@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 56
+			"value": 55
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 91
+			"value": 87
 		},
 		{
 			"label": "Major or critical",
-			"value": 24
+			"value": 22
 		},
 		{
 			"label": "All time",
-			"value": 403
+			"value": 407
 		}
 	],
 	"findings": [
-		"MongoDB Cloud reported 56 incidents in the last 12 months against 91 in the 12 months before: down 38%.",
-		"24 of the last 56 were marked major or critical, which is 43%.",
+		"MongoDB Cloud reported 55 incidents in the last 12 months against 87 in the 12 months before: down 37%.",
+		"22 of the last 55 were marked major or critical, which is 40%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					51
+					55
 				]
 			]
 		}

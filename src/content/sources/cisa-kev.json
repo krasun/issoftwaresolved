@@ -9,7 +9,7 @@
 		"It only covers vulnerabilities CISA knows about and considers actionable, so it undercounts total exploitation.",
 		"Its first years include a bulk load of older vulnerabilities, so the trend starts in 2023."
 	],
-	"checked": "Oct 30, 2026",
+	"checked": "Dec 17, 2026",
 	"license": "CC0 1.0",
 	"licenseUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
 	"attribution": "Data from the CISA Known Exploited Vulnerabilities catalog. Use does not imply endorsement by CISA or DHS. We count entries and publish the results.",

@@ -6,8 +6,8 @@
 	"metric": "New products launched on Uneed, latest full month",
 	"solvedIf": "Launching a product takes almost no effort",
 	"trendLabel": "Products launched on Uneed per month. A weak proxy, because it covers one launch site.",
-	"value": "851",
-	"change": "+179%",
+	"value": "941",
+	"change": "+159%",
 	"trend": [
 		{
 			"label": "2024-02",
@@ -15,15 +15,15 @@
 		},
 		{
 			"label": "2024-03",
-			"value": 87
+			"value": 86
 		},
 		{
 			"label": "2024-04",
-			"value": 107
+			"value": 106
 		},
 		{
 			"label": "2024-05",
-			"value": 98
+			"value": 95
 		},
 		{
 			"label": "2024-06",
@@ -31,131 +31,135 @@
 		},
 		{
 			"label": "2024-07",
-			"value": 124
+			"value": 123
 		},
 		{
 			"label": "2024-08",
-			"value": 147
+			"value": 143
 		},
 		{
 			"label": "2024-09",
-			"value": 158
+			"value": 154
 		},
 		{
 			"label": "2024-10",
-			"value": 285
+			"value": 279
 		},
 		{
 			"label": "2024-11",
-			"value": 293
+			"value": 289
 		},
 		{
 			"label": "2024-12",
-			"value": 387
-		},
-		{
-			"label": "2025-01",
-			"value": 401
-		},
-		{
-			"label": "2025-02",
-			"value": 353
-		},
-		{
-			"label": "2025-03",
-			"value": 414
-		},
-		{
-			"label": "2025-04",
 			"value": 380
 		},
 		{
+			"label": "2025-01",
+			"value": 392
+		},
+		{
+			"label": "2025-02",
+			"value": 347
+		},
+		{
+			"label": "2025-03",
+			"value": 402
+		},
+		{
+			"label": "2025-04",
+			"value": 371
+		},
+		{
 			"label": "2025-05",
-			"value": 413
+			"value": 405
 		},
 		{
 			"label": "2025-06",
-			"value": 419
+			"value": 412
 		},
 		{
 			"label": "2025-07",
-			"value": 408
+			"value": 398
 		},
 		{
 			"label": "2025-08",
-			"value": 445
+			"value": 436
 		},
 		{
 			"label": "2025-09",
-			"value": 318
+			"value": 309
 		},
 		{
 			"label": "2025-10",
-			"value": 305
+			"value": 295
 		},
 		{
 			"label": "2025-11",
-			"value": 382
+			"value": 364
 		},
 		{
 			"label": "2025-12",
-			"value": 410
+			"value": 409
 		},
 		{
 			"label": "2026-01",
-			"value": 390
+			"value": 388
 		},
 		{
 			"label": "2026-02",
-			"value": 352
+			"value": 349
 		},
 		{
 			"label": "2026-03",
-			"value": 369
+			"value": 365
 		},
 		{
 			"label": "2026-04",
-			"value": 384
+			"value": 383
 		},
 		{
 			"label": "2026-05",
-			"value": 473
+			"value": 446
 		},
 		{
 			"label": "2026-06",
-			"value": 577
+			"value": 549
 		},
 		{
 			"label": "2026-07",
-			"value": 662
+			"value": 657
 		},
 		{
 			"label": "2026-08",
-			"value": 673
+			"value": 669
 		},
 		{
 			"label": "2026-09",
-			"value": 841
+			"value": 834
 		},
 		{
 			"label": "2026-10",
-			"value": 851
+			"value": 841
+		},
+		{
+			"label": "2026-11",
+			"value": 941
 		}
 	],
 	"recent": [
 		100,
-		125.2,
-		134.4,
-		127.9,
-		115.4,
-		121,
-		125.9,
-		155.1,
-		189.2,
-		217,
-		220.7,
-		275.7,
-		279
+		112.4,
+		106.6,
+		95.9,
+		100.3,
+		105.2,
+		122.5,
+		150.8,
+		180.5,
+		183.8,
+		229.1,
+		231,
+		258.5
 	],
 	"status": "More launches",
 	"direction": "away",
@@ -165,15 +169,15 @@
 		"This is a weak proxy. It counts launches on one site, Uneed, not all new software.",
 		"Uneed's own growth and curation affect the counts. More launches do not establish more demand or AI's impact.",
 		"Launches count still-published products by real launch date. Removed products and relaunches can revise history.",
-		"On DevHunt, a launch site for developer tools, submissions changed +3% from 2025-08 to 2026-08, while Uneed launches changed +51% over the same months. The two sites disagree, so the rise may belong to Uneed rather than to software launches in general. Later DevHunt months are left out because a new submit form multiplied its submissions.",
-		"On Product Hunt, the largest launch site, products posted changed +326% from 2025-10 to 2026-10, while Uneed launches changed +179% over the same months."
+		"On DevHunt, a launch site for developer tools, submissions changed +3% from 2025-08 to 2026-08, while Uneed launches changed +53% over the same months. The two sites disagree, so the rise may belong to Uneed rather than to software launches in general. Later DevHunt months are left out because a new submit form multiplied its submissions.",
+		"On Product Hunt, the largest launch site, products posted changed +296% from 2025-11 to 2026-11, while Uneed launches changed +159% over the same months."
 	],
 	"chartNote": "Source: Uneed, uneed.best (CC BY 4.0). Complete months in America/Los_Angeles. The official launch-stats API replaces the former sitemap-date proxy across the full history. Dashed line: Data: DevHunt (devhunt.org), CC BY 4.0, developer tools submitted per month in UTC, shown only before its new submit form of September 2026.",
 	"monthlyActivity": [
 		{
 			"month": "2026-08",
 			"complete": true,
-			"launched": 673,
+			"launched": 669,
 			"submitted": 4695,
 			"declined": 685,
 			"estimated": true
@@ -181,7 +185,7 @@
 		{
 			"month": "2026-09",
 			"complete": true,
-			"launched": 841,
+			"launched": 834,
 			"submitted": 5397,
 			"declined": 1106,
 			"estimated": true
@@ -189,9 +193,17 @@
 		{
 			"month": "2026-10",
 			"complete": true,
-			"launched": 851,
+			"launched": 841,
 			"submitted": 11150,
 			"declined": 2123,
+			"estimated": true
+		},
+		{
+			"month": "2026-11",
+			"complete": true,
+			"launched": 941,
+			"submitted": 14072,
+			"declined": 6728,
 			"estimated": true
 		}
 	],
@@ -232,7 +244,7 @@
 			},
 			{
 				"label": "2024-10",
-				"value": 292
+				"value": 291
 			},
 			{
 				"label": "2024-11",
@@ -240,11 +252,11 @@
 			},
 			{
 				"label": "2024-12",
-				"value": 99
+				"value": 98
 			},
 			{
 				"label": "2025-01",
-				"value": 125
+				"value": 124
 			},
 			{
 				"label": "2025-02",
@@ -252,43 +264,43 @@
 			},
 			{
 				"label": "2025-03",
-				"value": 305
-			},
-			{
-				"label": "2025-04",
-				"value": 288
-			},
-			{
-				"label": "2025-05",
-				"value": 440
-			},
-			{
-				"label": "2025-06",
-				"value": 410
-			},
-			{
-				"label": "2025-07",
-				"value": 383
-			},
-			{
-				"label": "2025-08",
 				"value": 302
 			},
 			{
+				"label": "2025-04",
+				"value": 287
+			},
+			{
+				"label": "2025-05",
+				"value": 439
+			},
+			{
+				"label": "2025-06",
+				"value": 409
+			},
+			{
+				"label": "2025-07",
+				"value": 382
+			},
+			{
+				"label": "2025-08",
+				"value": 301
+			},
+			{
 				"label": "2025-09",
-				"value": 362
+				"value": 361
 			},
 			{
 				"label": "2025-10",
-				"value": 343
+				"value": 342
 			},
 			{
 				"label": "2025-11",
-				"value": 381
+				"value": 380
 			},
 			{
 				"label": "2025-12",
-				"value": 392
+				"value": 391
 			},
 			{
 				"label": "2026-01",
@@ -296,15 +308,15 @@
 			},
 			{
 				"label": "2026-02",
-				"value": 498
+				"value": 497
 			},
 			{
 				"label": "2026-03",
-				"value": 525
+				"value": 524
 			},
 			{
 				"label": "2026-04",
-				"value": 209
+				"value": 208
 			},
 			{
 				"label": "2026-05",
@@ -316,25 +328,25 @@
 			},
 			{
 				"label": "2026-07",
-				"value": 304
+				"value": 303
 			},
 			{
 				"label": "2026-08",
-				"value": 311
+				"value": 310
 			}
 		]
 	},
 	"analysis": {
 		"title": "How launches count in the score",
-		"intro": "The score combines three launch sites, so no one site's growth decides it. Starting at 1 in 2024-02, the index moves each month by the geometric mean of the sites' month-on-month changes. The combined index stands at 7.0 times in 2026-10.",
+		"intro": "The score combines three launch sites, so no one site's growth decides it. Starting at 1 in 2024-02, the index moves each month by the geometric mean of the sites' month-on-month changes. The combined index stands at 7.9 times in 2026-11.",
 		"points": [
-			"Uneed launches: 10.9 times their 2024-02 level by 2026-10.",
-			"DevHunt submissions: 2.4 times their 2024-02 level by 2026-08.",
-			"Product Hunt posts: 10.1 times their 2024-02 level by 2026-10.",
+			"Uneed launches: 12.1 times their 2024-02 level by 2026-11.",
+			"DevHunt submissions: 2.3 times their 2024-02 level by 2026-08.",
+			"Product Hunt posts: 11.6 times their 2024-02 level by 2026-11.",
 			"DevHunt leaves the index after 2026-08, the last month before its new submit form. Because the index is chained month to month, a site leaving doesn't make it jump, and it always needs at least two sites.",
 			"Growing 1,000 times scores 100%, as for the other growth signals, and launches count a quarter as much as other signals in their question, because launch sites can grow through their own popularity and pricing."
 		]
 	},
-	"score": 28,
-	"scoreReason": "Uneed, DevHunt and Product Hunt launches combined: 7.0 times their February 2024 level by October 2026. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
+	"score": 30,
+	"scoreReason": "Uneed, DevHunt and Product Hunt launches combined: 7.9 times their February 2024 level by November 2026. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
 }

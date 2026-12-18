@@ -16,7 +16,7 @@
 		"Stance labels come from an AI model and make mistakes, especially with sarcasm. Every \"getting solved\" label was checked by a second AI reviewer and 11 of 39 were corrected. The much larger \"not solved\" group was not fully checked, so it likely contains errors.",
 		"The sample covers up to 50 comments per month that mention specific phrases, so it does not represent all of Hacker News."
 	],
-	"checked": "2026-10",
+	"checked": "2026-12",
 	"role": "headline",
 	"dataPolicy": "numbers-only"
 }

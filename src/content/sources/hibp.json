@@ -11,7 +11,7 @@
 		"We count by the date a breach was added, which can be years after it happened.",
 		"A single huge breach can dominate the yearly account total."
 	],
-	"checked": "Oct 27, 2026",
+	"checked": "Dec 12, 2026",
 	"attribution": "Breach data from Have I Been Pwned (haveibeenpwned.com). We count verified breaches and publish the results.",
 	"role": "context",
 	"dataPolicy": "full-copy"

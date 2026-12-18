@@ -10,7 +10,7 @@
 		"Only npm and PyPI are included so far.",
 		"Malicious package reports arrive in bulk, so yearly swings are not a clean trend."
 	],
-	"checked": "Nov 1, 2026",
+	"checked": "Dec 18, 2026",
 	"attribution": "Data from OSV, including the GitHub Advisory Database, PyPI Advisory Database and OpenSSF Malicious Packages. We count entries and publish the results.",
 	"role": "context",
 	"dataPolicy": "full-copy"

@@ -1,13 +1,13 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "Questions, 2026-10",
-			"value": 1046
+			"label": "Questions, 2026-11",
+			"value": 725
 		},
 		{
 			"label": "Year over year",
-			"value": "-80%"
+			"value": "-86%"
 		},
 		{
 			"label": "November 2022",
@@ -15,7 +15,7 @@
 		}
 	],
 	"findings": [
-		"1,046 questions were asked in 2026-10, against 5,263 a year earlier and 109,120 when ChatGPT launched in November 2022.",
+		"725 questions were asked in 2026-11, against 5,347 a year earlier and 109,120 when ChatGPT launched in November 2022.",
 		"Questions were already falling before ChatGPT, so AI is only one possible cause."
 	],
 	"tables": [

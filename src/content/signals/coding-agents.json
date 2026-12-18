@@ -10,8 +10,8 @@
 		"Tools like Cursor and direct use of AI labs may not appear here, so this undercounts agent use.",
 		"The list of ranked apps grew over time, and more tokens can mean less efficient work rather than more of it."
 	],
-	"value": "205T",
-	"change": "+3179%",
+	"value": "222T",
+	"change": "+3084%",
 	"trend": [
 		{
 			"label": "2025-01",
@@ -39,7 +39,7 @@
 		},
 		{
 			"label": "2025-07",
-			"value": 2.5
+			"value": 2.6
 		},
 		{
 			"label": "2025-08",
@@ -47,7 +47,7 @@
 		},
 		{
 			"label": "2025-09",
-			"value": 6.8
+			"value": 6.9
 		},
 		{
 			"label": "2025-10",
@@ -63,75 +63,79 @@
 		},
 		{
 			"label": "2026-01",
-			"value": 4.5
+			"value": 4.6
 		},
 		{
 			"label": "2026-02",
-			"value": 13.4
+			"value": 7
 		},
 		{
 			"label": "2026-03",
-			"value": 29.9
+			"value": 11.5
 		},
 		{
 			"label": "2026-04",
-			"value": 30.8
+			"value": 30.9
 		},
 		{
 			"label": "2026-05",
-			"value": 28
+			"value": 28.1
 		},
 		{
 			"label": "2026-06",
-			"value": 47.5
+			"value": 47.9
 		},
 		{
 			"label": "2026-07",
-			"value": 60
+			"value": 60.4
 		},
 		{
 			"label": "2026-08",
-			"value": 101.3
+			"value": 113
 		},
 		{
 			"label": "2026-09",
-			"value": 143
+			"value": 153.3
 		},
 		{
 			"label": "2026-10",
-			"value": 204.6
+			"value": 224.8
+		},
+		{
+			"label": "2026-11",
+			"value": 221.8
 		}
 	],
 	"recent": [
 		100,
-		112.9,
-		69.4,
-		72.6,
-		216.1,
-		482.3,
-		496.8,
-		451.6,
-		766.1,
-		967.7,
-		1633.9,
-		2306.5,
-		3300
+		61.4,
+		65.7,
+		100,
+		164.3,
+		441.4,
+		401.4,
+		684.3,
+		862.9,
+		1614.3,
+		2190,
+		3211.4,
+		3168.6
 	],
 	"status": "Growing",
 	"direction": "toward",
 	"rule": "Growing when ranked coding apps use more tokens than in the same month a year before.",
-	"fromHigh": "At its high",
+	"fromHigh": "-1% from high",
 	"analysis": {
 		"title": "Most used coding apps",
-		"intro": "The top five of 2026-10.",
+		"intro": "The top five of 2026-11.",
 		"points": [
-			"Hermes Agent: 55T.",
-			"Claude Code: 46T.",
-			"Kilo Code: 26T.",
-			"Codex: 15T.",
-			"Cline: 14T."
+			"Hermes Agent: 57T.",
+			"Claude Code: 47T.",
+			"Kilo Code: 30T.",
+			"Codex: 13T.",
+			"OpenClaw: 12T."
 		]
 	},
-	"score": 79,
-	"scoreReason": "227 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
+	"score": 80,
+	"scoreReason": "246 times the tokens of January 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it."
 }

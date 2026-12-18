@@ -1,25 +1,25 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
-			"label": "Tokens, 2026-10",
-			"value": "787T"
+			"label": "Tokens, 2026-11",
+			"value": "1,061T"
 		},
 		{
 			"label": "Year over year",
-			"value": "+3423%"
+			"value": "+3893%"
 		},
 		{
 			"label": "Since 2025-01",
-			"value": "353x"
+			"value": "476x"
 		}
 	],
 	"findings": [
-		"Tokens used through OpenRouter reached 787T in 2026-10, against 22T a year earlier."
+		"Tokens used through OpenRouter reached 1,061T in 2026-11, against 27T a year earlier."
 	],
 	"tables": [
 		{
-			"title": "Most used models, 2026-10",
+			"title": "Most used models, 2026-11",
 			"columns": [
 				"Model",
 				"Tokens",
@@ -28,28 +28,28 @@
 			"rows": [
 				[
 					"deepseek/deepseek-v4.1-flash",
-					"198T",
-					"25%"
+					"371T",
+					"35%"
+				],
+				[
+					"tencent/hy4-flash",
+					"144T",
+					"14%"
 				],
 				[
 					"z-ai/glm-5.3-flash",
-					"57T",
-					"7%"
-				],
-				[
-					"tencent/hy4-preview",
-					"36T",
+					"52T",
 					"5%"
 				],
 				[
-					"xiaomi/mimo-v2.6-flash",
-					"35T",
-					"5%"
+					"tencent/hy4",
+					"38T",
+					"4%"
 				],
 				[
 					"openai/gpt-6-luna",
-					"34T",
-					"4%"
+					"33T",
+					"3%"
 				]
 			]
 		}

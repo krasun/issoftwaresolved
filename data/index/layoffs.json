@@ -1,13 +1,13 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"stats": [
 		{
 			"label": "Tech layoffs, last 12 months",
-			"value": "147K"
+			"value": "163K"
 		},
 		{
 			"label": "In cuts attributed to AI",
-			"value": "98K"
+			"value": "108K"
 		},
 		{
 			"label": "Share attributed to AI",
@@ -15,13 +15,13 @@
 		},
 		{
 			"label": "Share a year earlier",
-			"value": "26%"
+			"value": "29%"
 		}
 	],
 	"findings": [
-		"147,197 tech workers were laid off in the 12 months to October 2026, -6% on the 12 months to November 2022, when ChatGPT launched.",
-		"66% of them were in cuts the company or press attributed to AI, against 26% a year earlier.",
-		"About 36% of layoffs over the same 12 months have no published number, so the totals are too low."
+		"163,434 tech workers were laid off in the 12 months to November 2026, +5% on the 12 months to November 2022, when ChatGPT launched.",
+		"66% of them were in cuts the company or press attributed to AI, against 29% a year earlier.",
+		"About 37% of layoffs over the same 12 months have no published number, so the totals are too low."
 	],
 	"tables": [
 		{
@@ -47,7 +47,7 @@
 				],
 				[
 					"2022",
-					1231,
+					1232,
 					165269,
 					"–"
 				],
@@ -59,26 +59,26 @@
 				],
 				[
 					"2024",
-					634,
-					152922,
+					636,
+					154422,
 					10030
 				],
 				[
 					"2025",
-					333,
+					334,
 					122606,
 					35534
 				],
 				[
-					"2026 (to Nov 6, 2026)",
-					392,
-					142004,
-					93937
+					"2026 (to Dec 18, 2026)",
+					477,
+					164725,
+					108371
 				]
 			]
 		},
 		{
-			"title": "Largest cuts, 12 months to October 2026",
+			"title": "Largest cuts, 12 months to November 2026",
 			"columns": [
 				"Company",
 				"Month",
@@ -102,6 +102,12 @@
 					"Dell",
 					"2026-03",
 					11000,
+					"Yes"
+				],
+				[
+					"SAP",
+					"2026-11",
+					10000,
 					"Yes"
 				],
 				[
@@ -129,20 +135,14 @@
 					"Yes"
 				],
 				[
-					"HP",
-					"2025-11",
-					4000,
-					"Yes"
-				],
-				[
 					"Uber",
 					"2026-09",
 					3300,
 					"No"
 				],
 				[
-					"Intuit",
-					"2026-05",
+					"Amdocs",
+					"2026-11",
 					3000,
 					"Yes"
 				]

@@ -1,17 +1,17 @@
 {
-	"asOf": "2026-11-01",
+	"asOf": "2026-12-01",
 	"stats": [
 		{
 			"label": "Coding plans listed",
 			"value": 16
 		},
 		{
-			"label": "Listed in 2025-11",
+			"label": "Listed in 2025-12",
 			"value": 2
 		}
 	],
 	"findings": [
-		"models.dev listed 16 subscription plans for coding tools on Nov 1, 2026, up from 2 a year before. The first appeared in October 2025."
+		"models.dev listed 16 subscription plans for coding tools on Dec 1, 2026, up from 2 a year before. The first appeared in October 2025."
 	],
 	"tables": [
 		{

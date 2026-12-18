@@ -9,24 +9,24 @@
 	"caution": [
 		"An application is not a working business, and this sector also includes publishing and media. Applications jumped during the pandemic for reasons unrelated to AI."
 	],
-	"value": "13,806",
-	"change": "+49%",
+	"value": "16,185",
+	"change": "+54%",
 	"trend": [
 		{
 			"label": "2016-01",
-			"value": 5686
+			"value": 5683
 		},
 		{
 			"label": "2016-02",
-			"value": 5267
+			"value": 5262
 		},
 		{
 			"label": "2016-03",
-			"value": 5090
+			"value": 5087
 		},
 		{
 			"label": "2016-04",
-			"value": 5293
+			"value": 5291
 		},
 		{
 			"label": "2016-05",
@@ -34,39 +34,39 @@
 		},
 		{
 			"label": "2016-06",
-			"value": 4751
+			"value": 4752
 		},
 		{
 			"label": "2016-07",
-			"value": 5441
+			"value": 5436
 		},
 		{
 			"label": "2016-08",
-			"value": 5208
+			"value": 5214
 		},
 		{
 			"label": "2016-09",
-			"value": 5413
+			"value": 5409
 		},
 		{
 			"label": "2016-10",
-			"value": 5228
+			"value": 5229
 		},
 		{
 			"label": "2016-11",
-			"value": 5367
+			"value": 5370
 		},
 		{
 			"label": "2016-12",
-			"value": 5427
+			"value": 5441
 		},
 		{
 			"label": "2017-01",
-			"value": 5888
+			"value": 5885
 		},
 		{
 			"label": "2017-02",
-			"value": 5858
+			"value": 5843
 		},
 		{
 			"label": "2017-03",
@@ -78,155 +78,155 @@
 		},
 		{
 			"label": "2017-05",
-			"value": 5931
+			"value": 5933
 		},
 		{
 			"label": "2017-06",
-			"value": 6156
+			"value": 6159
 		},
 		{
 			"label": "2017-07",
-			"value": 6280
+			"value": 6275
 		},
 		{
 			"label": "2017-08",
-			"value": 6251
+			"value": 6258
 		},
 		{
 			"label": "2017-09",
-			"value": 5953
+			"value": 5949
 		},
 		{
 			"label": "2017-10",
-			"value": 5930
+			"value": 5934
 		},
 		{
 			"label": "2017-11",
-			"value": 6344
+			"value": 6347
 		},
 		{
 			"label": "2017-12",
-			"value": 6007
+			"value": 6019
 		},
 		{
 			"label": "2018-01",
-			"value": 6559
+			"value": 6557
 		},
 		{
 			"label": "2018-02",
-			"value": 6109
+			"value": 6084
 		},
 		{
 			"label": "2018-03",
-			"value": 6249
+			"value": 6250
 		},
 		{
 			"label": "2018-04",
-			"value": 6183
+			"value": 6185
 		},
 		{
 			"label": "2018-05",
-			"value": 6177
+			"value": 6187
 		},
 		{
 			"label": "2018-06",
-			"value": 6334
+			"value": 6341
 		},
 		{
 			"label": "2018-07",
-			"value": 5962
+			"value": 5965
 		},
 		{
 			"label": "2018-08",
-			"value": 5893
+			"value": 5897
 		},
 		{
 			"label": "2018-09",
-			"value": 6140
+			"value": 6132
 		},
 		{
 			"label": "2018-10",
-			"value": 6117
+			"value": 6122
 		},
 		{
 			"label": "2018-11",
-			"value": 5910
+			"value": 5907
 		},
 		{
 			"label": "2018-12",
-			"value": 6212
+			"value": 6218
 		},
 		{
 			"label": "2019-01",
-			"value": 5515
+			"value": 5509
 		},
 		{
 			"label": "2019-02",
-			"value": 6165
+			"value": 6130
 		},
 		{
 			"label": "2019-03",
-			"value": 6175
+			"value": 6178
 		},
 		{
 			"label": "2019-04",
-			"value": 6210
+			"value": 6215
 		},
 		{
 			"label": "2019-05",
-			"value": 6139
+			"value": 6160
 		},
 		{
 			"label": "2019-06",
-			"value": 6175
+			"value": 6191
 		},
 		{
 			"label": "2019-07",
-			"value": 5969
+			"value": 5977
 		},
 		{
 			"label": "2019-08",
-			"value": 6168
+			"value": 6169
 		},
 		{
 			"label": "2019-09",
-			"value": 5943
+			"value": 5938
 		},
 		{
 			"label": "2019-10",
-			"value": 6319
+			"value": 6318
 		},
 		{
 			"label": "2019-11",
-			"value": 6197
+			"value": 6186
 		},
 		{
 			"label": "2019-12",
-			"value": 6765
+			"value": 6760
 		},
 		{
 			"label": "2020-01",
-			"value": 5848
+			"value": 5836
 		},
 		{
 			"label": "2020-02",
-			"value": 6641
+			"value": 6601
 		},
 		{
 			"label": "2020-03",
-			"value": 5598
+			"value": 5606
 		},
 		{
 			"label": "2020-04",
-			"value": 5603
+			"value": 5610
 		},
 		{
 			"label": "2020-05",
-			"value": 6798
+			"value": 6839
 		},
 		{
 			"label": "2020-06",
-			"value": 8135
+			"value": 8171
 		},
 		{
 			"label": "2020-07",
@@ -238,316 +238,324 @@
 		},
 		{
 			"label": "2020-09",
-			"value": 9496
+			"value": 9485
 		},
 		{
 			"label": "2020-10",
-			"value": 8870
+			"value": 8850
 		},
 		{
 			"label": "2020-11",
-			"value": 8302
+			"value": 8270
 		},
 		{
 			"label": "2020-12",
-			"value": 7277
+			"value": 7265
 		},
 		{
 			"label": "2021-01",
-			"value": 10016
+			"value": 10002
 		},
 		{
 			"label": "2021-02",
-			"value": 9109
+			"value": 9057
 		},
 		{
 			"label": "2021-03",
-			"value": 9271
+			"value": 9301
 		},
 		{
 			"label": "2021-04",
-			"value": 9882
+			"value": 9900
 		},
 		{
 			"label": "2021-05",
-			"value": 10156
+			"value": 10230
 		},
 		{
 			"label": "2021-06",
-			"value": 8848
+			"value": 8890
 		},
 		{
 			"label": "2021-07",
-			"value": 8987
+			"value": 8966
 		},
 		{
 			"label": "2021-08",
-			"value": 8642
+			"value": 8661
 		},
 		{
 			"label": "2021-09",
-			"value": 8417
+			"value": 8406
 		},
 		{
 			"label": "2021-10",
-			"value": 8543
+			"value": 8492
 		},
 		{
 			"label": "2021-11",
-			"value": 8703
+			"value": 8668
 		},
 		{
 			"label": "2021-12",
-			"value": 8636
+			"value": 8605
 		},
 		{
 			"label": "2022-01",
-			"value": 8643
+			"value": 8613
 		},
 		{
 			"label": "2022-02",
-			"value": 8581
+			"value": 8571
 		},
 		{
 			"label": "2022-03",
-			"value": 7645
+			"value": 7723
 		},
 		{
 			"label": "2022-04",
-			"value": 8360
+			"value": 8382
 		},
 		{
 			"label": "2022-05",
-			"value": 8377
+			"value": 8464
 		},
 		{
 			"label": "2022-06",
-			"value": 8106
+			"value": 8122
 		},
 		{
 			"label": "2022-07",
-			"value": 8228
+			"value": 8187
 		},
 		{
 			"label": "2022-08",
-			"value": 7969
+			"value": 8026
 		},
 		{
 			"label": "2022-09",
-			"value": 8023
+			"value": 7968
 		},
 		{
 			"label": "2022-10",
-			"value": 8229
+			"value": 8146
 		},
 		{
 			"label": "2022-11",
-			"value": 7920
+			"value": 7942
 		},
 		{
 			"label": "2022-12",
-			"value": 8167
+			"value": 8148
 		},
 		{
 			"label": "2023-01",
-			"value": 8100
+			"value": 8053
 		},
 		{
 			"label": "2023-02",
-			"value": 8560
+			"value": 8626
 		},
 		{
 			"label": "2023-03",
-			"value": 8498
+			"value": 8603
 		},
 		{
 			"label": "2023-04",
-			"value": 8698
+			"value": 8778
 		},
 		{
 			"label": "2023-05",
-			"value": 8252
+			"value": 8331
 		},
 		{
 			"label": "2023-06",
-			"value": 8687
+			"value": 8694
 		},
 		{
 			"label": "2023-07",
-			"value": 9198
+			"value": 9135
 		},
 		{
 			"label": "2023-08",
-			"value": 8657
+			"value": 8822
 		},
 		{
 			"label": "2023-09",
-			"value": 8226
+			"value": 8260
 		},
 		{
 			"label": "2023-10",
-			"value": 8241
+			"value": 8144
 		},
 		{
 			"label": "2023-11",
-			"value": 8271
+			"value": 8241
 		},
 		{
 			"label": "2023-12",
-			"value": 8191
+			"value": 8153
 		},
 		{
 			"label": "2024-01",
-			"value": 8384
+			"value": 8352
 		},
 		{
 			"label": "2024-02",
-			"value": 8166
+			"value": 8347
 		},
 		{
 			"label": "2024-03",
-			"value": 8036
+			"value": 8224
 		},
 		{
 			"label": "2024-04",
-			"value": 7749
+			"value": 7871
 		},
 		{
 			"label": "2024-05",
-			"value": 7939
+			"value": 8027
 		},
 		{
 			"label": "2024-06",
-			"value": 8165
+			"value": 8160
 		},
 		{
 			"label": "2024-07",
-			"value": 8269
+			"value": 8182
 		},
 		{
 			"label": "2024-08",
-			"value": 8825
+			"value": 9011
 		},
 		{
 			"label": "2024-09",
-			"value": 8600
+			"value": 8621
 		},
 		{
 			"label": "2024-10",
-			"value": 8364
+			"value": 8232
 		},
 		{
 			"label": "2024-11",
-			"value": 8558
+			"value": 8550
 		},
 		{
 			"label": "2024-12",
-			"value": 9253
+			"value": 9184
 		},
 		{
 			"label": "2025-01",
-			"value": 7594
+			"value": 7646
 		},
 		{
 			"label": "2025-02",
-			"value": 8650
+			"value": 8811
 		},
 		{
 			"label": "2025-03",
-			"value": 8597
+			"value": 8617
 		},
 		{
 			"label": "2025-04",
-			"value": 8644
+			"value": 8860
 		},
 		{
 			"label": "2025-05",
-			"value": 8930
+			"value": 9113
 		},
 		{
 			"label": "2025-06",
-			"value": 9071
+			"value": 9353
 		},
 		{
 			"label": "2025-07",
-			"value": 9299
+			"value": 9694
 		},
 		{
 			"label": "2025-08",
-			"value": 9619
+			"value": 9947
 		},
 		{
 			"label": "2025-09",
-			"value": 9252
+			"value": 9567
 		},
 		{
 			"label": "2025-10",
-			"value": 9361
+			"value": 9628
 		},
 		{
 			"label": "2025-11",
-			"value": 10185
+			"value": 10493
 		},
 		{
 			"label": "2025-12",
-			"value": 10250
+			"value": 10699
 		},
 		{
 			"label": "2026-01",
-			"value": 10680
+			"value": 10812
 		},
 		{
 			"label": "2026-02",
-			"value": 11126
+			"value": 11327
 		},
 		{
 			"label": "2026-03",
-			"value": 11528
+			"value": 11794
 		},
 		{
 			"label": "2026-04",
-			"value": 12117
+			"value": 12414
 		},
 		{
 			"label": "2026-05",
-			"value": 12523
+			"value": 12587
 		},
 		{
 			"label": "2026-06",
-			"value": 13075
+			"value": 13113
 		},
 		{
 			"label": "2026-07",
-			"value": 13176
+			"value": 13318
 		},
 		{
 			"label": "2026-08",
-			"value": 13231
+			"value": 13406
 		},
 		{
 			"label": "2026-09",
-			"value": 13806
+			"value": 13986
+		},
+		{
+			"label": "2026-10",
+			"value": 15298
+		},
+		{
+			"label": "2026-11",
+			"value": 16185
 		}
 	],
 	"recent": [
 		100,
-		101.2,
-		110.1,
-		110.8,
-		115.4,
-		120.3,
-		124.6,
-		131,
-		135.4,
-		141.3,
-		142.4,
-		143,
-		149.2
+		102,
+		103,
+		107.9,
+		112.4,
+		118.3,
+		120,
+		125,
+		126.9,
+		127.8,
+		133.3,
+		145.8,
+		154.2
 	],
 	"status": "More applications",
 	"direction": "toward",
 	"rule": "More applications when more are filed than in the same month a year before.",
 	"fromHigh": "At its high",
-	"score": 24,
-	"scoreReason": "Up 74% since ChatGPT launched."
+	"score": 31,
+	"scoreReason": "Up 104% since ChatGPT launched."
 }

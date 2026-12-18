@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 69
+			"value": 67
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 59
+			"value": 62
 		},
 		{
 			"label": "Major or critical",
-			"value": 23
+			"value": 21
 		},
 		{
 			"label": "All time",
-			"value": 496
+			"value": 502
 		}
 	],
 	"findings": [
-		"Netlify reported 69 incidents in the last 12 months against 59 in the 12 months before: up 17%.",
-		"23 of the last 69 were marked major or critical, which is 33%.",
+		"Netlify reported 67 incidents in the last 12 months against 62 in the 12 months before: up 8%.",
+		"21 of the last 67 were marked major or critical, which is 31%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					61
+					67
 				]
 			]
 		}

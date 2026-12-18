@@ -1,22 +1,22 @@
 {
-	"asOf": "2026-11-01",
+	"asOf": "2026-12-01",
 	"stats": [
 		{
 			"label": "Services listing the top model",
-			"value": 81
+			"value": 123
 		},
 		{
 			"label": "Services listed",
-			"value": 237
+			"value": 336
 		},
 		{
 			"label": "Year over year",
-			"value": "+376%"
+			"value": "+515%"
 		}
 	],
 	"findings": [
-		"GLM-5.3 is listed by 81 services, against 17 for the top model a year before.",
-		"The catalogue grew from 57 to 237 services, so the top model's share went from 30% to 34% of them."
+		"GLM 5.3 is listed by 123 services, against 20 for the top model a year before.",
+		"The catalogue grew from 69 to 336 services, so the top model's share went from 29% to 37% of them."
 	],
 	"tables": [
 		{
@@ -27,44 +27,44 @@
 			],
 			"rows": [
 				[
-					"GLM-5.3",
-					81
+					"GLM 5.3",
+					123
 				],
 				[
-					"GLM-5.2",
-					80
+					"GLM 5.3 Flash",
+					122
 				],
 				[
 					"Kimi K3",
-					77
-				],
-				[
-					"GLM-5.3-Flash",
-					77
-				],
-				[
-					"DeepSeek V4 Pro",
-					66
-				],
-				[
-					"Kimi K2.6",
-					63
-				],
-				[
-					"GPT OSS 120B",
-					61
+					96
 				],
 				[
 					"DeepSeek V4.1 Flash",
-					61
+					92
 				],
 				[
-					"DeepSeek V4 Flash",
-					60
+					"DeepSeek v4 Pro",
+					84
 				],
 				[
-					"MiniMax-M3",
-					57
+					"GLM-5.2",
+					75
+				],
+				[
+					"DeepSeek V4.1 Flash",
+					74
+				],
+				[
+					"GPT OSS 120B",
+					73
+				],
+				[
+					"Qwen3.8 27B",
+					72
+				],
+				[
+					"Kimi K3.1 Pro",
+					69
 				]
 			]
 		}

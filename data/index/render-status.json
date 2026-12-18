@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 87
+			"value": 70
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 71
+			"value": 85
 		},
 		{
 			"label": "Major or critical",
-			"value": 34
+			"value": 27
 		},
 		{
 			"label": "All time",
-			"value": 507
+			"value": 510
 		}
 	],
 	"findings": [
-		"Render reported 87 incidents in the last 12 months against 71 in the 12 months before: up 23%.",
-		"34 of the last 87 were marked major or critical, which is 39%.",
+		"Render reported 70 incidents in the last 12 months against 85 in the 12 months before: down 18%.",
+		"27 of the last 70 were marked major or critical, which is 39%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					67
+					70
 				]
 			]
 		}

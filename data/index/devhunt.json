@@ -1,5 +1,5 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-11",
 	"chart": {
 		"name": "Developer tools submitted to DevHunt per month",
 		"trend": [
@@ -41,7 +41,7 @@
 			},
 			{
 				"label": "2024-10",
-				"value": 292
+				"value": 291
 			},
 			{
 				"label": "2024-11",
@@ -49,11 +49,11 @@
 			},
 			{
 				"label": "2024-12",
-				"value": 99
+				"value": 98
 			},
 			{
 				"label": "2025-01",
-				"value": 125
+				"value": 124
 			},
 			{
 				"label": "2025-02",
@@ -61,43 +61,43 @@
 			},
 			{
 				"label": "2025-03",
-				"value": 305
-			},
-			{
-				"label": "2025-04",
-				"value": 288
-			},
-			{
-				"label": "2025-05",
-				"value": 440
-			},
-			{
-				"label": "2025-06",
-				"value": 410
-			},
-			{
-				"label": "2025-07",
-				"value": 383
-			},
-			{
-				"label": "2025-08",
 				"value": 302
 			},
 			{
+				"label": "2025-04",
+				"value": 287
+			},
+			{
+				"label": "2025-05",
+				"value": 439
+			},
+			{
+				"label": "2025-06",
+				"value": 409
+			},
+			{
+				"label": "2025-07",
+				"value": 382
+			},
+			{
+				"label": "2025-08",
+				"value": 301
+			},
+			{
 				"label": "2025-09",
-				"value": 362
+				"value": 361
 			},
 			{
 				"label": "2025-10",
-				"value": 343
+				"value": 342
 			},
 			{
 				"label": "2025-11",
-				"value": 381
+				"value": 380
 			},
 			{
 				"label": "2025-12",
-				"value": 392
+				"value": 391
 			},
 			{
 				"label": "2026-01",
@@ -105,15 +105,15 @@
 			},
 			{
 				"label": "2026-02",
-				"value": 498
+				"value": 497
 			},
 			{
 				"label": "2026-03",
-				"value": 525
+				"value": 524
 			},
 			{
 				"label": "2026-04",
-				"value": 209
+				"value": 208
 			},
 			{
 				"label": "2026-05",
@@ -125,11 +125,11 @@
 			},
 			{
 				"label": "2026-07",
-				"value": 304
+				"value": 303
 			},
 			{
 				"label": "2026-08",
-				"value": 311
+				"value": 310
 			},
 			{
 				"label": "2026-09",
@@ -137,32 +137,36 @@
 			},
 			{
 				"label": "2026-10",
-				"value": 3203
+				"value": 3217
+			},
+			{
+				"label": "2026-11",
+				"value": 4082
 			}
 		]
 	},
 	"stats": [
 		{
 			"label": "Submitted, 2026-08",
-			"value": 311
+			"value": 310
 		},
 		{
 			"label": "Year over year",
 			"value": "+3%"
 		},
 		{
-			"label": "Submitted, 2026-10",
-			"value": 3203
+			"label": "Submitted, 2026-11",
+			"value": 4082
 		},
 		{
 			"label": "Since 2024-01",
-			"value": 12572
+			"value": 16648
 		}
 	],
 	"findings": [
-		"311 developer tools were submitted in 2026-08, against 302 in 2025-08: +3%. Uneed launches changed +51% over the same months.",
-		"On 2026-09-27, DevHunt's new submit form started filling itself from a website URL. 3,203 tools were submitted in 2026-10. DevHunt says to read this jump as a change to the form, not to demand, so we compare only months before 2026-09.",
-		"Share of submissions tagged AI Agents: 8.7% in 2026-08, against 2.6% a year before; MCP: 7.7% in 2026-08, against 2.3% a year before; AI Coding: 3.2% in 2026-08, against 0.7% a year before. DevHunt added these categories in 2026 and tagged older tools once, so the history is its classifier's reading.",
+		"310 developer tools were submitted in 2026-08, against 301 in 2025-08: +3%. Uneed launches changed +53% over the same months.",
+		"On 2026-09-27, DevHunt's new submit form started filling itself from a website URL. 4,082 tools were submitted in 2026-11. DevHunt says to read this jump as a change to the form, not to demand, so we compare only months before 2026-09.",
+		"Share of submissions tagged AI Agents: 9% in 2026-08, against 2.7% a year before; MCP: 8.1% in 2026-08, against 2.3% a year before; AI Coding: 3.2% in 2026-08, against 0.7% a year before. DevHunt added these categories in 2026 and tagged older tools once, so the history is its classifier's reading.",
 		"Launch counts follow DevHunt's free queue and pricing more than demand. 2025-01 and 2026-01 hold large batches of queued free tools, so we use submissions.",
 		"DevHunt logs 16 changes to its pricing, launch queue, moderation and categories since 2024-03-05. The paywall of 2024-11-05 cut submissions, which shows how much the site's own rules move these counts.",
 		"Tools later deleted or blocked are left out of every month, so past months can go down slightly. This is one site for developer tools, and its growth may reflect the site itself."
@@ -183,9 +187,9 @@
 				[
 					"2024-01",
 					163,
-					613,
+					601,
 					8,
-					"0.6%",
+					"1.2%",
 					"0%",
 					"1.2%"
 				],
@@ -263,9 +267,9 @@
 				],
 				[
 					"2024-10",
-					292,
+					291,
 					105,
-					15,
+					16,
 					"0.7%",
 					"0%",
 					"0%"
@@ -273,7 +277,7 @@
 				[
 					"2024-11",
 					123,
-					130,
+					129,
 					9,
 					"3.3%",
 					"0%",
@@ -281,18 +285,18 @@
 				],
 				[
 					"2024-12",
-					99,
+					98,
 					136,
-					4,
+					5,
 					"2%",
 					"0%",
 					"0%"
 				],
 				[
 					"2025-01",
-					125,
-					941,
-					4,
+					124,
+					938,
+					5,
 					"1.6%",
 					"0%",
 					"0.8%"
@@ -308,90 +312,90 @@
 				],
 				[
 					"2025-03",
-					305,
+					302,
 					69,
-					10,
+					13,
 					"2%",
 					"1%",
 					"0.7%"
 				],
 				[
 					"2025-04",
-					288,
+					287,
 					83,
-					15,
+					16,
 					"2.1%",
 					"0.7%",
 					"0%"
 				],
 				[
 					"2025-05",
-					440,
+					439,
 					63,
-					13,
+					14,
 					"3%",
 					"0.5%",
 					"0.7%"
 				],
 				[
 					"2025-06",
-					410,
+					409,
 					72,
-					11,
-					"3.7%",
+					12,
+					"3.4%",
 					"0.7%",
 					"1%"
 				],
 				[
 					"2025-07",
-					383,
+					382,
 					88,
-					5,
+					6,
 					"3.4%",
 					"0.5%",
 					"0.8%"
 				],
 				[
 					"2025-08",
-					302,
-					60,
-					9,
-					"2.6%",
+					301,
+					59,
+					10,
+					"2.7%",
 					"2.3%",
 					"0.7%"
 				],
 				[
 					"2025-09",
-					362,
+					361,
 					76,
-					10,
+					11,
 					"5%",
 					"0.8%",
 					"1.1%"
 				],
 				[
 					"2025-10",
-					343,
+					342,
 					65,
-					13,
+					14,
 					"4.4%",
 					"1.5%",
 					"0.6%"
 				],
 				[
 					"2025-11",
-					381,
+					380,
 					145,
-					12,
+					13,
 					"2.9%",
 					"1.3%",
 					"1.3%"
 				],
 				[
 					"2025-12",
-					392,
+					391,
 					83,
-					9,
+					10,
 					"4.1%",
 					"2%",
 					"2.6%"
@@ -399,7 +403,7 @@
 				[
 					"2026-01",
 					434,
-					2554,
+					2589,
 					8,
 					"5.5%",
 					"1.4%",
@@ -407,35 +411,35 @@
 				],
 				[
 					"2026-02",
-					498,
+					497,
 					93,
-					14,
+					15,
 					"6.8%",
 					"2.8%",
 					"1.6%"
 				],
 				[
 					"2026-03",
-					525,
+					524,
 					108,
-					15,
+					16,
 					"9%",
 					"4.4%",
 					"2.3%"
 				],
 				[
 					"2026-04",
-					209,
+					208,
 					92,
-					8,
-					"8.6%",
-					"6.2%",
+					9,
+					"8.7%",
+					"6.3%",
 					"1.9%"
 				],
 				[
 					"2026-05",
 					209,
-					73,
+					72,
 					12,
 					"9.6%",
 					"2.9%",
@@ -444,7 +448,7 @@
 				[
 					"2026-06",
 					276,
-					104,
+					103,
 					10,
 					"13.4%",
 					"7.6%",
@@ -452,26 +456,26 @@
 				],
 				[
 					"2026-07",
-					304,
-					100,
-					10,
+					303,
+					99,
+					11,
 					"13.2%",
 					"6.3%",
 					"4.3%"
 				],
 				[
 					"2026-08",
-					311,
+					310,
 					83,
-					16,
-					"8.7%",
-					"7.7%",
+					17,
+					"9%",
+					"8.1%",
 					"3.2%"
 				],
 				[
 					"2026-09",
 					553,
-					98,
+					97,
 					129,
 					"11.9%",
 					"9.2%",
@@ -479,12 +483,21 @@
 				],
 				[
 					"2026-10",
-					3203,
+					3217,
 					340,
-					203,
+					189,
 					"9.4%",
-					"7.6%",
-					"7.7%"
+					"7.7%",
+					"7.6%"
+				],
+				[
+					"2026-11",
+					4082,
+					344,
+					293,
+					"9.1%",
+					"8.2%",
+					"6.6%"
 				]
 			]
 		},

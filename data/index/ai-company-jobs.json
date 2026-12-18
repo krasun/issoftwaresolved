@@ -1,22 +1,22 @@
 {
-	"asOf": "Nov 1, 2026",
+	"asOf": "Dec 18, 2026",
 	"stats": [
 		{
 			"label": "Engineering roles",
-			"value": 464
+			"value": 393
 		},
 		{
 			"label": "Companies hiring",
-			"value": "11 of 11"
+			"value": "9 of 9"
 		},
 		{
 			"label": "All open roles",
-			"value": 2694
+			"value": 2559
 		}
 	],
 	"findings": [
-		"11 of 11 companies list open software engineering roles, 464 in total.",
-		"OpenAI has the most, with 162."
+		"9 of 9 companies list open software engineering roles, 393 in total.",
+		"OpenAI has the most, with 163."
 	],
 	"tables": [
 		{
@@ -29,58 +29,48 @@
 			"rows": [
 				[
 					"OpenAI",
-					162,
-					810
+					163,
+					892
 				],
 				[
 					"Anthropic",
-					99,
-					675
+					91,
+					719
 				],
 				[
 					"Perplexity",
-					53,
-					138
-				],
-				[
-					"xAI",
-					44,
-					308
+					56,
+					152
 				],
 				[
 					"Cohere",
-					29,
-					122
-				],
-				[
-					"Cursor",
 					24,
-					125
+					130
 				],
 				[
 					"Mistral",
-					22,
-					229
+					21,
+					292
 				],
 				[
 					"Lovable",
-					14,
-					80
+					17,
+					78
 				],
 				[
 					"Replit",
-					8,
-					34
+					9,
+					33
 				],
 				[
 					"Factory",
-					5,
-					67
+					8,
+					81
 				],
 				[
 					"Cognition",
 					4,
-					106
+					182
 				]
 			]
 		}

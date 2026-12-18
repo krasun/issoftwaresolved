@@ -1,5 +1,5 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
@@ -11,16 +11,16 @@
 		},
 		{
 			"label": "Major or critical",
-			"value": 8
+			"value": 7
 		},
 		{
 			"label": "All time",
-			"value": 605
+			"value": 608
 		}
 	],
 	"findings": [
 		"Bitbucket reported 23 incidents in the last 12 months against 30 in the 12 months before: down 23%.",
-		"8 of the last 23 were marked major or critical, which is 35%.",
+		"7 of the last 23 were marked major or critical, which is 30%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					20
+					23
 				]
 			]
 		}

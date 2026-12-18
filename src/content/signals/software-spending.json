@@ -9,8 +9,8 @@
 	"caution": [
 		"Higher spending can also mean software is more useful, so a rise does not prove it is far from solved. This counts investment by US businesses, and not all software purchases."
 	],
-	"value": "$986B",
-	"change": "+13%",
+	"value": "$1013B",
+	"change": "+16%",
 	"trend": [
 		{
 			"label": "2016-01",
@@ -182,7 +182,7 @@
 		},
 		{
 			"label": "2026-07",
-			"value": 986
+			"value": 1013
 		}
 	],
 	"recent": [
@@ -190,12 +190,12 @@
 		100.6,
 		106.8,
 		110.3,
-		112.9
+		116
 	],
 	"status": "Still rising",
 	"direction": "away",
 	"rule": "Still rising when real investment is higher than a year before.",
 	"fromHigh": "At its high",
 	"score": 0,
-	"scoreReason": "Against real GDP: Up 28% since ChatGPT launched."
+	"scoreReason": "Against real GDP: Up 31% since ChatGPT launched."
 }

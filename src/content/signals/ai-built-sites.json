@@ -11,7 +11,7 @@
 		"The crawl only lists sites with enough Chrome traffic, so most new or small sites are missing, and sites built with AI elsewhere look hand-built.",
 		"It counts for a quarter as much as other signals in the score, because its history is short and its base is tiny."
 	],
-	"value": "6,768",
+	"value": "6,470",
 	"trend": [
 		{
 			"label": "2025-12",
@@ -52,6 +52,14 @@
 		{
 			"label": "2026-09",
 			"value": 6768
+		},
+		{
+			"label": "2026-10",
+			"value": 6580
+		},
+		{
+			"label": "2026-11",
+			"value": 6470
 		}
 	],
 	"recent": [
@@ -64,21 +72,23 @@
 		250.9,
 		290.8,
 		310.2,
-		316.7
+		316.7,
+		307.9,
+		302.8
 	],
-	"status": "Growing",
-	"direction": "toward",
+	"status": "Shrinking",
+	"direction": "away",
 	"rule": "Growing when more sites are detected than three months before.",
-	"fromHigh": "At its high",
+	"fromHigh": "-4% from high",
 	"analysis": {
 		"title": "What is happening to WordPress",
 		"intro": "WordPress is losing share of the web, but this data shows the fall, not its cause, and AI builders are far too small to explain it.",
 		"points": [
-			"WordPress ran 14.8% of the top 1 million sites in 2026-09, against 17.9% a year earlier.",
-			"It ran 31.1% of all crawled sites in 2026-09, against 34.2% a year earlier.",
-			"Sites on Lovable and Emergent are 6,768, against 2,714,694 on WordPress."
+			"WordPress ran 14.0% of the top 1 million sites in 2026-11, against 17.4% a year earlier.",
+			"It ran 29.7% of all crawled sites in 2026-11, against 33.9% a year earlier.",
+			"Sites on Lovable and Emergent are 6,470, against 2,453,300 on WordPress."
 		]
 	},
-	"score": 17,
-	"scoreReason": "3.2 times the sites of December 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
+	"score": 16,
+	"scoreReason": "3.0 times the sites of December 2025. The goal is 1,000 times. The bar is logarithmic, so 32 times fills half of it. Counts a quarter as much as other signals here."
 }

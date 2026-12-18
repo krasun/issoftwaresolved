@@ -1,26 +1,26 @@
 {
-	"asOf": "2026-10",
+	"asOf": "2026-12",
 	"stats": [
 		{
 			"label": "Last 12 months",
-			"value": 398
+			"value": 377
 		},
 		{
 			"label": "Previous 12 months",
-			"value": 282
+			"value": 292
 		},
 		{
 			"label": "Major or critical",
-			"value": 143
+			"value": 142
 		},
 		{
 			"label": "All time",
-			"value": 819
+			"value": 838
 		}
 	],
 	"findings": [
-		"Claude reported 398 incidents in the last 12 months against 282 in the 12 months before: up 41%.",
-		"143 of the last 398 were marked major or critical, which is 36%.",
+		"Claude reported 377 incidents in the last 12 months against 292 in the 12 months before: up 29%.",
+		"142 of the last 377 were marked major or critical, which is 38%.",
 		"More reported incidents can mean more failures, more products or more honest reporting. These numbers cannot separate them."
 	],
 	"tables": [
@@ -53,7 +53,7 @@
 				],
 				[
 					"2026",
-					358
+					377
 				]
 			]
 		}
